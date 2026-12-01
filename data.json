@@ -92646,6 +92646,15 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16893.0.0_reven_recovery_dev-channel_RevenMPKeys-v11.bin.zip",
         "kernel_version": 7,
         "linux_version": "6.12.100-01502-gdbf6d2784c9a"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796061405,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.12.100-01499-gc4171a445c06"
       }
     ],
     "brand_names": [
