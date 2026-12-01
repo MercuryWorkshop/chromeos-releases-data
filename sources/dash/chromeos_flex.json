@@ -17,13 +17,13 @@
         "version": "16836.33.0"
       },
       "158": {
-        "chromeVersion": "158.0.8127.65",
+        "chromeVersion": "158.0.8127.98",
         "comparedToMostCommon": 0,
-        "version": "16868.24.0"
+        "version": "16868.29.0"
       },
       "brandNameToFormattedDeviceMap": {
         "ChromeOS Flex": {
-          "kernel": "6.12.100"
+          "kernel": "6.12.109"
         }
       },
       "brandNames": [
@@ -39,7 +39,7 @@
         "152": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16765.51.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
         "154": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16805.36.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
         "156": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16836.32.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
-        "158": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip"
+        "158": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip"
       },
       "servingBeta": {
         "chromeVersion": "159.0.8154.28",
@@ -52,9 +52,9 @@
         "version": "15483.0.0"
       },
       "servingDev": {
-        "chromeVersion": "160.0.8169.0_pre1746965",
+        "chromeVersion": "160.0.8170.0_pre1748261",
         "comparedToMostCommon": 0,
-        "version": "16893.0.0"
+        "version": "16900.0.0"
       },
       "servingLtc": {
         "chromeVersion": "150.0.7871.290",
@@ -73,8 +73,8 @@
       }
     }
   },
-  "creationDate": "2026-11-29",
-  "creationTime": "17:48 PT",
+  "creationDate": "2026-12-01",
+  "creationTime": "01:48 PT",
   "enterprisePins": [
     158,
     156,
