@@ -11,18 +11,18 @@
           "brandNameToFormattedDeviceMap": {
             "ASUS Meet Compute System (Intel 10th Gen)": {
               "architecture": "X86_64",
-              "kernel": "5.15.213",
+              "kernel": "5.15.220",
               "platform": "Cometlake-U"
             },
             "CTL Meet Compute System (Intel 10th Gen)": {
               "architecture": "X86_64",
-              "kernel": "5.15.213",
+              "kernel": "5.15.220",
               "platform": "Cometlake-U"
             }
           },
           "brandNames": [
-            "CTL Meet Compute System (Intel 10th Gen)",
-            "ASUS Meet Compute System (Intel 10th Gen)"
+            "ASUS Meet Compute System (Intel 10th Gen)",
+            "CTL Meet Compute System (Intel 10th Gen)"
           ],
           "fsiMilestoneNumber": "-",
           "isAue": false,
@@ -37,9 +37,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -61,7 +61,7 @@
           "brandNameToFormattedDeviceMap": {
             "Meet Compute System - Series One (Intel 10th Gen)": {
               "architecture": "X86_64",
-              "kernel": "5.15.213",
+              "kernel": "5.15.220",
               "platform": "Cometlake-U"
             }
           },
@@ -81,9 +81,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -105,7 +105,7 @@
           "brandNameToFormattedDeviceMap": {
             "Series One Board 65": {
               "architecture": "X86_64",
-              "kernel": "5.15.213",
+              "kernel": "5.15.220",
               "platform": "Cometlake-U"
             }
           },
@@ -125,9 +125,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -149,7 +149,7 @@
           "brandNameToFormattedDeviceMap": {
             "Series One Desk 27": {
               "architecture": "X86_64",
-              "kernel": "5.15.213",
+              "kernel": "5.15.220",
               "platform": "Cometlake-U"
             }
           },
@@ -169,9 +169,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -253,7 +253,7 @@
           "brandNameToFormattedDeviceMap": {
             "Meet Compute System - Series One (Intel 13th Gen)": {
               "architecture": "X86_64",
-              "kernel": "6.6.147",
+              "kernel": "6.6.156",
               "platform": "RaptorLake-U"
             }
           },
@@ -273,9 +273,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -297,18 +297,18 @@
           "brandNameToFormattedDeviceMap": {
             "ASUS Meet Compute System (Intel 13th Gen)": {
               "architecture": "X86_64",
-              "kernel": "6.6.147",
+              "kernel": "6.6.156",
               "platform": "RaptorLake-U"
             },
             "CTL Meet Compute System (Intel 13th Gen)": {
               "architecture": "X86_64",
-              "kernel": "6.6.147",
+              "kernel": "6.6.156",
               "platform": "RaptorLake-U"
             }
           },
           "brandNames": [
-            "ASUS Meet Compute System (Intel 13th Gen)",
-            "CTL Meet Compute System (Intel 13th Gen)"
+            "CTL Meet Compute System (Intel 13th Gen)",
+            "ASUS Meet Compute System (Intel 13th Gen)"
           ],
           "fsiMilestoneNumber": "M138",
           "isAue": false,
@@ -323,9 +323,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -371,9 +371,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -425,9 +425,9 @@
             "version": "16700.25.20"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -464,9 +464,9 @@
             "132": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16093.68.26_fizz-cfm_recovery_stable-channel_FizzMPKeys-v17.bin.zip"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -494,9 +494,9 @@
             "132": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16093.68.26_fizz-cfm_recovery_stable-channel_FizzMPKeys-v17.bin.zip"
           },
           "servingCanary": {
-            "chromeVersion": "160.0.8191.0_pre1757087",
+            "chromeVersion": "160.0.8195.0_pre1757854",
             "comparedToMostCommon": 0,
-            "version": "16904.0.0"
+            "version": "16907.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -657,8 +657,8 @@
       }
     }
   },
-  "creationDate": "2026-12-01",
-  "creationTime": "01:52 PT",
+  "creationDate": "2026-12-02",
+  "creationTime": "13:53 PT",
   "enterprisePins": [
     138,
     90,
