@@ -3174,6 +3174,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_asurada_recovery_stable-channel_AsuradaMPKeys-v10.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.1.180-17742-g0ebc159dc428"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_asurada_recovery_stable-channel_AsuradaMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.1.180-17742-g0ebc159dc428"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_asurada_recovery_beta-channel_AsuradaMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.1.180-17772-geb3617bbf7fb"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_asurada_recovery_lts-channel_AsuradaMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.1.166-17635-g671c7c37a555"
       }
     ],
     "brand_names": [
@@ -5284,6 +5311,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_atlas_recovery_beta-channel_AtlasMPKeys-v10.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_atlas_recovery_beta-channel_AtlasMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_atlas_recovery_lts-channel_AtlasMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -10210,6 +10255,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_brask_recovery_stable-channel_BraskMPKeys-v37.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_brask_recovery_stable-channel_BraskMPKeys-v37.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_brask_recovery_beta-channel_BraskMPKeys-v37.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_brask_recovery_lts-channel_BraskMPKeys-v37.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -11541,6 +11613,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_brox_recovery_stable-channel_BroxMPKeys-v8.bin.zip",
         "kernel_version": 5,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_brox_recovery_stable-channel_BroxMPKeys-v8.bin.zip",
+        "kernel_version": 5,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_brox_recovery_beta-channel_BroxMPKeys-v8.bin.zip",
+        "kernel_version": 5,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_brox_recovery_lts-channel_BroxMPKeys-v8.bin.zip",
+        "kernel_version": 5,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -11554,6 +11653,7 @@
       "^CABOC-BFCK .*",
       "^JUBILANT-XBAV.*",
       "^JUBILEUM-GBAV.*",
+      "^JUBILEUM-RTHT.*",
       "^LOTSO-IHOS .*"
     ]
   },
@@ -13449,6 +13549,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_brya_recovery_stable-channel_BryaMPKeys-v23.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_brya_recovery_stable-channel_BryaMPKeys-v23.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_brya_recovery_beta-channel_BryaMPKeys-v23.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_brya_recovery_lts-channel_BryaMPKeys-v23.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -20192,6 +20319,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_cherry_recovery_stable-channel_CherryMPKeys-v11.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26484-gc8b1fad5cb58"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_cherry_recovery_stable-channel_CherryMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26484-gc8b1fad5cb58"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_cherry_recovery_beta-channel_CherryMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_cherry_recovery_lts-channel_CherryMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -22535,6 +22689,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_coral_recovery_beta-channel_CoralMPKeys-v28.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_coral_recovery_beta-channel_CoralMPKeys-v28.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_coral_recovery_lts-channel_CoralMPKeys-v28.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -24259,6 +24431,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_corsola_recovery_stable-channel_CorsolaMPKeys-v25.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_corsola_recovery_stable-channel_CorsolaMPKeys-v25.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_corsola_recovery_beta-channel_CorsolaMPKeys-v25.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24764-g3f8de2ac31c"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_corsola_recovery_lts-channel_CorsolaMPKeys-v25.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1"
       }
     ],
     "brand_names": [
@@ -28097,6 +28296,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_dedede_recovery_stable-channel_DededeMPKeys-v59.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.1.180-17742-g0ebc159dc428"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_dedede_recovery_stable-channel_DededeMPKeys-v59.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.1.180-17742-g0ebc159dc428"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_dedede_recovery_beta-channel_DededeMPKeys-v59.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.1.180-17772-geb3617bbf7fb"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_dedede_recovery_lts-channel_DededeMPKeys-v59.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.1.166-17635-g671c7c37a55e"
       }
     ],
     "brand_names": [
@@ -30488,6 +30714,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_drallion_recovery_stable-channel_DrallionMPKeys-v10.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_drallion_recovery_stable-channel_DrallionMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_drallion_recovery_beta-channel_DrallionMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24764-g3f8de2ac31cd"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_drallion_recovery_lts-channel_DrallionMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1d"
       }
     ],
     "brand_names": [
@@ -35221,6 +35474,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_eve_recovery_beta-channel_EveMPKeys-v11.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_eve_recovery_beta-channel_EveMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_eve_recovery_lts-channel_EveMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -38828,6 +39099,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_fizz_recovery_beta-channel_FizzMPKeys-v21.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.4.302-23889-g53878e86bcb0"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_fizz_recovery_beta-channel_FizzMPKeys-v21.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.4.302-23889-g53878e86bcb0"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_fizz_recovery_lts-channel_FizzMPKeys-v21.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.4.302-23864-ga8dbeba419c1"
       }
     ],
     "brand_names": [
@@ -40926,6 +41215,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_geralt_recovery_stable-channel_GeraltMPKeys-v8.bin.zip",
         "kernel_version": 6,
         "linux_version": "6.1.180-17742-g0ebc159dc428"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_geralt_recovery_stable-channel_GeraltMPKeys-v8.bin.zip",
+        "kernel_version": 6,
+        "linux_version": "6.1.180-17742-g0ebc159dc428"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_geralt_recovery_beta-channel_GeraltMPKeys-v8.bin.zip",
+        "kernel_version": 6,
+        "linux_version": "6.1.180-17772-geb3617bbf7fb"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_geralt_recovery_lts-channel_GeraltMPKeys-v8.bin.zip",
+        "kernel_version": 6,
+        "linux_version": "6.1.166-17635-g671c7c37a555"
       }
     ],
     "brand_names": [
@@ -44086,6 +44402,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_grunt_recovery_beta-channel_GruntMPKeys-v14.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_grunt_recovery_beta-channel_GruntMPKeys-v14.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_grunt_recovery_lts-channel_GruntMPKeys-v14.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -46443,6 +46777,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_guybrush_recovery_stable-channel_GuybrushMPKeys-v12.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_guybrush_recovery_stable-channel_GuybrushMPKeys-v12.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_guybrush_recovery_beta-channel_GuybrushMPKeys-v12.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_guybrush_recovery_lts-channel_GuybrushMPKeys-v12.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -48382,6 +48743,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_hana_recovery_beta-channel_HanaMPKeys-v16.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.15.213-24764-g3f8de2ac31c"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_hana_recovery_beta-channel_HanaMPKeys-v16.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24764-g3f8de2ac31c"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_hana_recovery_lts-channel_HanaMPKeys-v16.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1"
       }
     ],
     "brand_names": [
@@ -50695,6 +51074,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_hatch_recovery_stable-channel_HatchMPKeys-v14.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_hatch_recovery_stable-channel_HatchMPKeys-v14.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_hatch_recovery_beta-channel_HatchMPKeys-v14.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24764-g3f8de2ac31cd"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_hatch_recovery_lts-channel_HatchMPKeys-v14.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1d"
       }
     ],
     "brand_names": [
@@ -53460,6 +53866,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_jacuzzi_recovery_stable-channel_JacuzziMPKeys-v21.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26484-gc8b1fad5cb58"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_jacuzzi_recovery_stable-channel_JacuzziMPKeys-v21.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26484-gc8b1fad5cb58"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_jacuzzi_recovery_beta-channel_JacuzziMPKeys-v21.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_jacuzzi_recovery_lts-channel_JacuzziMPKeys-v21.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -53936,6 +54369,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_jedi_recovery_stable-channel_JediMPKeys-v5.bin.zip",
         "kernel_version": 4,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_jedi_recovery_stable-channel_JediMPKeys-v5.bin.zip",
+        "kernel_version": 4,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_jedi_recovery_beta-channel_JediMPKeys-v5.bin.zip",
+        "kernel_version": 4,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_jedi_recovery_lts-channel_JediMPKeys-v5.bin.zip",
+        "kernel_version": 4,
+        "linux_version": "6.6.119-CL7037511-v57-09250-g689d8233d45d-dirty"
       }
     ],
     "brand_names": [
@@ -55828,6 +56288,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_kalista_recovery_beta-channel_KalistaMPKeys-v10.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.4.302-23889-g53878e86bcb0"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_kalista_recovery_beta-channel_KalistaMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.4.302-23889-g53878e86bcb0"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_kalista_recovery_lts-channel_KalistaMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.4.302-23864-ga8dbeba419c1"
       }
     ],
     "brand_names": [
@@ -60353,6 +60831,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_kukui_recovery_stable-channel_KukuiMPKeys-v13.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26484-gc8b1fad5cb58"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_kukui_recovery_stable-channel_KukuiMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26484-gc8b1fad5cb58"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_kukui_recovery_beta-channel_KukuiMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_kukui_recovery_lts-channel_KukuiMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -65788,6 +66293,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_nami_recovery_beta-channel_NamiMPKeys-v13.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.4.302-23889-g53878e86bcb0"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_nami_recovery_beta-channel_NamiMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.4.302-23889-g53878e86bcb0"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_nami_recovery_lts-channel_NamiMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.4.302-23864-ga8dbeba419c1"
       }
     ],
     "brand_names": [
@@ -67633,6 +68156,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_nautilus_recovery_beta-channel_NautilusMPKeys-v10.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_nautilus_recovery_beta-channel_NautilusMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_nautilus_recovery_lts-channel_NautilusMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -69151,6 +69692,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_nirva_recovery_stable-channel_NissaMPKeys-v76.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_nirva_recovery_stable-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_nirva_recovery_beta-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_nirva_recovery_lts-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -69163,6 +69731,7 @@
     "hwid_matches": [
       "^CRAASKYU2-RKZE.*",
       "^RUKEN-ISVK.*",
+      "^RYNAR-LAZE.*",
       "^TELITHN50-MWQR.*",
       "^TELTICN50-WRJE.*"
     ]
@@ -70879,6 +71448,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_nissa_recovery_stable-channel_NissaMPKeys-v76.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_nissa_recovery_stable-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_nissa_recovery_beta-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_nissa_recovery_lts-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -71168,6 +71764,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_nissa2_recovery_stable-channel_NissaMPKeys-v76.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_nissa2_recovery_stable-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_nissa2_recovery_beta-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_nissa2_recovery_lts-channel_NissaMPKeys-v76.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -73411,6 +74034,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_nocturne_recovery_beta-channel_NocturneMPKeys-v9.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_nocturne_recovery_beta-channel_NocturneMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_nocturne_recovery_lts-channel_NocturneMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -76974,6 +77615,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_octopus_recovery_stable-channel_OctopusMPKeys-v39.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_octopus_recovery_stable-channel_OctopusMPKeys-v39.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_octopus_recovery_beta-channel_OctopusMPKeys-v39.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24764-g3f8de2ac31cd"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_octopus_recovery_lts-channel_OctopusMPKeys-v39.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1d"
       }
     ],
     "brand_names": [
@@ -82011,6 +82679,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_puff_recovery_stable-channel_PuffMPKeys-v19.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_puff_recovery_stable-channel_PuffMPKeys-v19.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_puff_recovery_beta-channel_PuffMPKeys-v19.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.213-24764-g3f8de2ac31cd"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_puff_recovery_lts-channel_PuffMPKeys-v19.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1d"
       }
     ],
     "brand_names": [
@@ -83784,6 +84479,15 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.13.0_pyro_recovery_beta-channel_PyroMPKeys-v9.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26483-ga2bfc02ac467"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_pyro_recovery_beta-channel_PyroMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
       }
     ],
     "brand_names": [
@@ -86434,6 +87138,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_rammus_recovery_beta-channel_RammusMPKeys-v10.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_rammus_recovery_beta-channel_RammusMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_rammus_recovery_lts-channel_RammusMPKeys-v10.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -87511,6 +88233,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_rauru_recovery_stable-channel_RauruMPKeys-v8.bin.zip",
         "kernel_version": 5,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_rauru_recovery_stable-channel_RauruMPKeys-v8.bin.zip",
+        "kernel_version": 5,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_rauru_recovery_beta-channel_RauruMPKeys-v8.bin.zip",
+        "kernel_version": 5,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_rauru_recovery_lts-channel_RauruMPKeys-v8.bin.zip",
+        "kernel_version": 5,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -89342,6 +90091,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_reef_recovery_beta-channel_ReefMPKeys-v11.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_reef_recovery_beta-channel_ReefMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_reef_recovery_lts-channel_ReefMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -92655,6 +93422,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
         "kernel_version": 7,
         "linux_version": "6.12.100-01499-gc4171a445c06"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "ltc-channel",
+        "last_modified": 1796135459,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_reven_recovery_ltc-channel_RevenMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.12.54-01182-g3ee99cb2447d"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796146809,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_reven_recovery_lts-channel_RevenMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.12.54-01182-g3ee99cb2447d"
       }
     ],
     "brand_names": [
@@ -94115,6 +94900,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_rex_recovery_stable-channel_RexMPKeys-v8.bin.zip",
         "kernel_version": 6,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_rex_recovery_stable-channel_RexMPKeys-v8.bin.zip",
+        "kernel_version": 6,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_rex_recovery_beta-channel_RexMPKeys-v8.bin.zip",
+        "kernel_version": 6,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_rex_recovery_lts-channel_RexMPKeys-v8.bin.zip",
+        "kernel_version": 6,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -96998,6 +97810,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_sand_recovery_beta-channel_SandMPKeys-v9.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_sand_recovery_beta-channel_SandMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_sand_recovery_lts-channel_SandMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -99205,6 +100035,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_sarien_recovery_beta-channel_SarienMPKeys-v11.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_sarien_recovery_beta-channel_SarienMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_sarien_recovery_lts-channel_SarienMPKeys-v11.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -103092,6 +103940,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_skyrim_recovery_stable-channel_SkyrimMPKeys-v13.bin.zip",
         "kernel_version": 7,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_skyrim_recovery_stable-channel_SkyrimMPKeys-v13.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_skyrim_recovery_beta-channel_SkyrimMPKeys-v13.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_skyrim_recovery_lts-channel_SkyrimMPKeys-v13.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -103896,6 +104771,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_skywalker_recovery_stable-channel_SkywalkerMPKeys-v15.bin.zip",
         "kernel_version": 3,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_skywalker_recovery_stable-channel_SkywalkerMPKeys-v15.bin.zip",
+        "kernel_version": 3,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_skywalker_recovery_beta-channel_SkywalkerMPKeys-v15.bin.zip",
+        "kernel_version": 3,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_skywalker_recovery_lts-channel_SkywalkerMPKeys-v12.bin.zip",
+        "kernel_version": 3,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -103929,6 +104831,7 @@
       "^ANAKIN360-DVQN.*",
       "^BAZE-OVGS.*",
       "^DOOKU-PYHA.*",
+      "^GROGU-BRST.*",
       "^GROGU-IVAT.*",
       "^JAINA-FKKX.*",
       "^JYE-BLUP.*",
@@ -103941,6 +104844,7 @@
       "^QUIGON-QGHN.*",
       "^SHAAK-NSSJ.*",
       "^SIDIOUS-JBXR.*",
+      "^STARROS-YGTX.*",
       "^STARROS-ZTYS.*",
       "^TARKIN-FUTR.*",
       "^TARKIN-WZLK.*",
@@ -105661,6 +106565,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_snappy_recovery_beta-channel_SnappyMPKeys-v9.bin.zip",
         "kernel_version": 8,
         "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_snappy_recovery_beta-channel_SnappyMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.262-26501-g1588f1800042"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_snappy_recovery_lts-channel_SnappyMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "5.10.237-26378-g31b312dced2f"
       }
     ],
     "brand_names": [
@@ -107485,6 +108407,24 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.10.0_soraka_recovery_beta-channel_SorakaMPKeys-v9.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_soraka_recovery_beta-channel_SorakaMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_soraka_recovery_lts-channel_SorakaMPKeys-v9.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -109424,6 +110364,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_staryu_recovery_stable-channel_StaryuMPKeys-v11.bin.zip",
         "kernel_version": 7,
         "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_staryu_recovery_stable-channel_StaryuMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "5.15.213-24756-g130a31b8cb07"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_staryu_recovery_beta-channel_StaryuMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "5.15.213-24764-g3f8de2ac31c"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_staryu_recovery_lts-channel_StaryuMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "5.15.195-24660-g4aaa830b3f1"
       }
     ],
     "brand_names": [
@@ -111983,6 +112950,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_strongbad_recovery_stable-channel_StrongbadMPKeys-v13.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_strongbad_recovery_stable-channel_StrongbadMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_strongbad_recovery_beta-channel_StrongbadMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_strongbad_recovery_lts-channel_StrongbadMPKeys-v13.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -117162,6 +118156,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_trogdor_recovery_stable-channel_TrogdorMPKeys-v19.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_trogdor_recovery_stable-channel_TrogdorMPKeys-v19.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_trogdor_recovery_beta-channel_TrogdorMPKeys-v19.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_trogdor_recovery_lts-channel_TrogdorMPKeys-v19.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
@@ -123622,6 +124643,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_volteer_recovery_stable-channel_VolteerMPKeys-v15.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.12.100-01499-gc4171a445c06"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_volteer_recovery_stable-channel_VolteerMPKeys-v15.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.12.100-01499-gc4171a445c06"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_volteer_recovery_beta-channel_VolteerMPKeys-v15.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.12.100-01501-g51b95a8c6ae3"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_volteer_recovery_lts-channel_VolteerMPKeys-v15.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.12.54-01182-g3ee99cb2447d"
       }
     ],
     "brand_names": [
@@ -128698,6 +129746,33 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.24.0_zork_recovery_stable-channel_ZorkMPKeys-v15.bin.zip",
         "kernel_version": 8,
         "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16868.29.0",
+        "chrome_version": "158.0.8127.98",
+        "channel": "stable-channel",
+        "last_modified": 1796147614,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_zork_recovery_stable-channel_ZorkMPKeys-v15.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09727-ga904fa39a73f"
+      },
+      {
+        "platform_version": "16883.23.0",
+        "chrome_version": "159.0.8154.54",
+        "channel": "beta-channel",
+        "last_modified": 1796154853,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16883.23.0_zork_recovery_beta-channel_ZorkMPKeys-v15.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.147-09792-gc3031f3e2ec6"
+      },
+      {
+        "platform_version": "16700.71.0",
+        "chrome_version": "150.0.7871.290",
+        "channel": "lts-channel",
+        "last_modified": 1796202328,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_zork_recovery_lts-channel_ZorkMPKeys-v15.bin.zip",
+        "kernel_version": 8,
+        "linux_version": "6.6.119-09309-gbae7abec7b58"
       }
     ],
     "brand_names": [
