@@ -23,7 +23,7 @@
       },
       "brandNameToFormattedDeviceMap": {
         "ChromeOS Flex": {
-          "kernel": "6.12.109"
+          "kernel": "6.12.113"
         }
       },
       "brandNames": [
@@ -42,9 +42,9 @@
         "158": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip"
       },
       "servingBeta": {
-        "chromeVersion": "159.0.8154.28",
+        "chromeVersion": "159.0.8154.54",
         "comparedToMostCommon": 0,
-        "version": "16883.13.0"
+        "version": "16883.23.0"
       },
       "servingCanary": {
         "chromeVersion": "116.0.5802.0",
@@ -73,8 +73,8 @@
       }
     }
   },
-  "creationDate": "2026-12-01",
-  "creationTime": "01:48 PT",
+  "creationDate": "2026-12-02",
+  "creationTime": "13:48 PT",
   "enterprisePins": [
     158,
     156,
