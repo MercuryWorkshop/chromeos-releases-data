@@ -93913,6 +93913,15 @@
         "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16700.71.0_reven_recovery_lts-channel_RevenMPKeys-v11.bin.zip",
         "kernel_version": 7,
         "linux_version": "6.12.54-01182-g3ee99cb2447d"
+      },
+      {
+        "platform_version": "16868.37.0",
+        "chrome_version": "158.0.8127.123",
+        "channel": "stable-channel",
+        "last_modified": 1796750762,
+        "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.37.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
+        "kernel_version": 7,
+        "linux_version": "6.12.100-01499-gc4171a445c06"
       }
     ],
     "brand_names": [
