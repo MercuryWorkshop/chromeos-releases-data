@@ -78,20 +78,20 @@
   {
     "channel": "STABLE",
     "desc": "",
-    "file": "chromeos_16868.29.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin",
+    "file": "chromeos_16868.37.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin",
     "filesize": 9523261952,
     "hwidmatch": "^REVEN($|-.*)",
     "manufacturer": "Google ChromeOS Flex",
-    "md5": "00e70edea6ecbf1ddb338890d2dd2c7f",
+    "md5": "b3244f7a7e9ca3564916aa3abdb8539e",
     "model": "ChromeOS Flex",
     "name": "ChromeOS Flex",
     "photourl": "",
-    "sha1": "45e63f4546c84557726d81f3bd4725b4aae164f7",
+    "sha1": "58bf5890e16b733fc6248ed98b91be5b7e962246",
     "sku": "",
-    "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.29.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
-    "version": "16868.29.0",
-    "zipfilesize": 1357714025,
-    "chrome_version": "158.0.8127.98",
+    "url": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.37.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
+    "version": "16868.37.0",
+    "zipfilesize": 1355760331,
+    "chrome_version": "158.0.8127.123",
     "hwids": []
   }
 ]
