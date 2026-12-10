@@ -42,9 +42,9 @@
         "158": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.37.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip"
       },
       "servingBeta": {
-        "chromeVersion": "159.0.8154.54",
+        "chromeVersion": "160.0.8195.17",
         "comparedToMostCommon": 0,
-        "version": "16883.23.0"
+        "version": "16905.10.0"
       },
       "servingCanary": {
         "chromeVersion": "116.0.5802.0",
@@ -67,14 +67,14 @@
         "version": "16700.71.0"
       },
       "servingStable": {
-        "chromeVersion": "158.0.8127.123",
+        "chromeVersion": "158.0.8127.135",
         "comparedToMostCommon": 0,
-        "version": "16868.37.0"
+        "version": "16868.39.0"
       }
     }
   },
-  "creationDate": "2026-12-08",
-  "creationTime": "23:48 PT",
+  "creationDate": "2026-12-10",
+  "creationTime": "01:48 PT",
   "enterprisePins": [
     158,
     156,
