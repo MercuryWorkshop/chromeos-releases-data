@@ -17,9 +17,9 @@
         "version": "16836.33.0"
       },
       "158": {
-        "chromeVersion": "158.0.8127.123",
+        "chromeVersion": "158.0.8127.135",
         "comparedToMostCommon": 0,
-        "version": "16868.37.0"
+        "version": "16868.39.0"
       },
       "brandNameToFormattedDeviceMap": {
         "ChromeOS Flex": {
@@ -39,7 +39,7 @@
         "152": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16765.51.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
         "154": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16805.36.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
         "156": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16836.32.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip",
-        "158": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.37.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip"
+        "158": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16868.39.0_reven_recovery_stable-channel_RevenMPKeys-v11.bin.zip"
       },
       "servingBeta": {
         "chromeVersion": "160.0.8195.17",
@@ -73,7 +73,7 @@
       }
     }
   },
-  "creationDate": "2026-12-11",
+  "creationDate": "2026-12-12",
   "creationTime": "01:48 PT",
   "enterprisePins": [
     158,
