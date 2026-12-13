@@ -307,8 +307,8 @@
             }
           },
           "brandNames": [
-            "CTL Meet Compute System (Intel 13th Gen)",
-            "ASUS Meet Compute System (Intel 13th Gen)"
+            "ASUS Meet Compute System (Intel 13th Gen)",
+            "CTL Meet Compute System (Intel 13th Gen)"
           ],
           "fsiMilestoneNumber": "M138",
           "isAue": false,
@@ -409,8 +409,8 @@
             }
           },
           "brandNames": [
-            "CTL Meet Compute System",
-            "ASUS Meet Compute System"
+            "ASUS Meet Compute System",
+            "CTL Meet Compute System"
           ],
           "fsiMilestoneNumber": "-",
           "isAue": false,
@@ -464,9 +464,9 @@
             "132": "https://dl.google.com/dl/edgedl/chromeos/recovery/chromeos_16093.68.26_fizz-cfm_recovery_stable-channel_FizzMPKeys-v17.bin.zip"
           },
           "servingCanary": {
-            "chromeVersion": "161.0.8214.0_pre1768742",
-            "comparedToMostCommon": 0,
-            "version": "16918.0.0"
+            "chromeVersion": "161.0.8216.0_pre1770175",
+            "comparedToMostCommon": 1,
+            "version": "16919.0.0"
           },
           "servingDev": {
             "chromeVersion": "150.0.7871.169",
@@ -658,7 +658,7 @@
     }
   },
   "creationDate": "2026-12-12",
-  "creationTime": "01:54 PT",
+  "creationTime": "23:54 PT",
   "enterprisePins": [
     138,
     90,
