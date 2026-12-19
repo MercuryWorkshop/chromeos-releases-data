@@ -739,22 +739,22 @@
             }
           },
           "brandNames": [
+            "BenQ Chromebox OPS TEY1C",
+            "Newline Chromebox OPS",
+            "AOPEN Chromebox OPS / AOPEN Chromebox Enterprise OPS",
+            "Promethean Chromebox OPS",
+            "Bujia Development Product",
+            "ViewSonic Chromebox OPS",
+            "Prowise OPS",
+            "IMAGO Chromebox OPS",
+            "SPC Chromebox OPS",
+            "LG Chromebox OPS CRMQ-1LDGA",
+            "CTL Chromebox OPS OPx1-3 / CTL Chromebox Enterprise OPS OPx1-3 / CTL Chromebox OPS OPx1-7 / CTL Chromebox Enterprise OPS OPx1-7",
+            "Centerm Chromebox OPS OP660 / Centerm Chromebox Enterprise OPS OP660",
             "SMART Chromebox OPS CB13-i3 / SMART Chromebox OPS CB13-i5",
             "Evolve III Chromebox OPS Connect",
-            "CTL Chromebox OPS OPx1-3 / CTL Chromebox Enterprise OPS OPx1-3 / CTL Chromebox OPS OPx1-7 / CTL Chromebox Enterprise OPS OPx1-7",
-            "Satsuki Chromebox OPS / Satsuki Chromebox Enterprise OPS",
-            "Promethean Chromebox OPS",
-            "BenQ Chromebox OPS TEY1C",
-            "IMAGO Chromebox OPS",
-            "Centerm Chromebox OPS OP660 / Centerm Chromebox Enterprise OPS OP660",
-            "Prowise OPS",
-            "ViewSonic Chromebox OPS",
             "Dabliu Chromebox OPS",
-            "LG Chromebox OPS CRMQ-1LDGA",
-            "Newline Chromebox OPS",
-            "Bujia Development Product",
-            "AOPEN Chromebox OPS / AOPEN Chromebox Enterprise OPS",
-            "SPC Chromebox OPS"
+            "Satsuki Chromebox OPS / Satsuki Chromebox Enterprise OPS"
           ],
           "fsiMilestoneNumber": "M130",
           "isAue": false,
@@ -869,9 +869,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "kinox": {
@@ -944,9 +944,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "kuldax": {
@@ -1159,11 +1159,11 @@
             }
           },
           "brandNames": [
-            "AOPEN Chromebox 4 / AOPEN Chromebox Enterprise 4",
             "Centerm Chromebox D661 / Centerm Chromebox Enterprise D661",
             "Lisbon Development Product",
-            "Promethean Chromebox 3",
-            "CTL Chromebox CBx3 / CTL Chromebox Enterprise CBx3"
+            "CTL Chromebox CBx3 / CTL Chromebox Enterprise CBx3",
+            "AOPEN Chromebox 4 / AOPEN Chromebox Enterprise 4",
+            "Promethean Chromebox 3"
           ],
           "fsiMilestoneNumber": "M114",
           "isAue": false,
@@ -1353,9 +1353,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "moxoe": {
@@ -1394,8 +1394,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebox CX7, Acer Chromebox Enterprise CX7",
-            "AOPEN Chromebox Commercial 5, AOPEN Chromebox Enterprise Commercial 5"
+            "AOPEN Chromebox Commercial 5, AOPEN Chromebox Enterprise Commercial 5",
+            "Acer Chromebox CX7, Acer Chromebox Enterprise CX7"
           ],
           "fsiMilestoneNumber": "M148",
           "isAue": false,
@@ -1629,8 +1629,8 @@
             }
           },
           "brandNames": [
-            "Chromebook Plus 516 (CBE596-1, CBE596-1T, CBE596-1-TCO, CBE596-1T-TCO)",
-            "Acer Chromebook Plus 516 (CB516-1H,CB516-1HT), Acer Chromebook Enterprise Plus 516 (CBE596-1, CBE596-1T, CBE596-1-TCO, CBE596-1T-TCO)"
+            "Acer Chromebook Plus 516 (CB516-1H,CB516-1HT), Acer Chromebook Enterprise Plus 516 (CBE596-1, CBE596-1T, CBE596-1-TCO, CBE596-1T-TCO)",
+            "Chromebook Plus 516 (CBE596-1, CBE596-1T, CBE596-1-TCO, CBE596-1T-TCO)"
           ],
           "fsiMilestoneNumber": "M132",
           "isAue": false,
@@ -1824,9 +1824,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "banshee": {
@@ -2049,9 +2049,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "dochi": {
@@ -2322,8 +2322,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook Spin 714  -- CP714-1WN / Acer Chromebook Enterprise Spin 714 -- CP714-1WN",
-            "Acer Chromebook Spin 714  -- CP714-2WN / Acer Chromebook Enterprise Spin 714 -- CP714-2WN"
+            "Acer Chromebook Spin 714  -- CP714-2WN / Acer Chromebook Enterprise Spin 714 -- CP714-2WN",
+            "Acer Chromebook Spin 714  -- CP714-1WN / Acer Chromebook Enterprise Spin 714 -- CP714-1WN"
           ],
           "fsiMilestoneNumber": "M101",
           "isAue": false,
@@ -2404,8 +2404,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook Plus CX34 CX3402CVA",
-            "ASUS Chromebook Plus CX34 CX3402CBA"
+            "ASUS Chromebook Plus CX34 CX3402CBA",
+            "ASUS Chromebook Plus CX34 CX3402CVA"
           ],
           "fsiMilestoneNumber": "M115",
           "isAue": false,
@@ -2718,8 +2718,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook 516 GE (CBG516-1H)",
-            "Acer Chromebook Plus 516 GE (CBG516-2H)"
+            "Acer Chromebook Plus 516 GE (CBG516-2H)",
+            "Acer Chromebook 516 GE (CBG516-1H)"
           ],
           "fsiMilestoneNumber": "M105",
           "isAue": false,
@@ -2834,9 +2834,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "redrix": {
@@ -2909,9 +2909,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "taeko": {
@@ -2962,10 +2962,10 @@
             }
           },
           "brandNames": [
-            "Lenovo Flex 5i Chromebook 14\"/IdeaPad Flex 5i Chromebook (14\", 7)",
-            "Lenovo Flex 5i Chromebook (14\", 7)",
+            "Lenovo 5i Chromebook 16\"/IdeaPad 5i Chromebook (16\", 7)",
             "IdeaPad Flex 5i Chromebook Plus (14\", 7)",
-            "Lenovo 5i Chromebook 16\"/IdeaPad 5i Chromebook (16\", 7)"
+            "Lenovo Flex 5i Chromebook 14\"/IdeaPad Flex 5i Chromebook (14\", 7)",
+            "Lenovo Flex 5i Chromebook (14\", 7)"
           ],
           "fsiMilestoneNumber": "M100",
           "isAue": false,
@@ -3305,9 +3305,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "zavala": {
@@ -3380,9 +3380,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         }
       }
@@ -4035,8 +4035,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook CX1100CNA",
-            "ASUS Chromebook C223"
+            "ASUS Chromebook C223",
+            "ASUS Chromebook CX1100CNA"
           ],
           "fsiMilestoneNumber": "M67",
           "isAue": false,
@@ -4094,8 +4094,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook C523",
-            "ASUS Chromebook CX1500CNA"
+            "ASUS Chromebook CX1500CNA",
+            "ASUS Chromebook C523"
           ],
           "fsiMilestoneNumber": "M70",
           "isAue": false,
@@ -4171,11 +4171,11 @@
             }
           },
           "brandNames": [
-            "Multilaser Chromebook M11C-PC912",
-            "CTL chromebook NL7",
             "Lanix Chromebook C116",
+            "CTL chromebook NL7",
+            "Edxis Chromebook 11",
             "Positivo Chromebook N2110",
-            "Edxis Chromebook 11"
+            "Multilaser Chromebook M11C-PC912"
           ],
           "fsiMilestoneNumber": "M66",
           "isAue": false,
@@ -4257,12 +4257,12 @@
             }
           },
           "brandNames": [
-            "Edxis Chromebook X11",
             "Positivo Chromebook N2112",
+            "Edxis Chromebook X11",
+            "Viglen Chromebook 360C",
             "CTL Chromebook NL7 / NL7T-360 / NL7TW-360",
             "Lanix Chromebook C116",
-            "Multilaser Chromebook M11HC-PC911",
-            "Viglen Chromebook 360C"
+            "Multilaser Chromebook M11HC-PC911"
           ],
           "fsiMilestoneNumber": "M67",
           "isAue": false,
@@ -4924,11 +4924,11 @@
             }
           },
           "brandNames": [
-            "Sector 5 E3 Chromebook",
-            "CTL Chromebook J41 / J41T",
             "PCmerge Chromebook AL116",
-            "Viglen Chromebook 11C",
-            "Prowise Chromebook Eduline"
+            "CTL Chromebook J41 / J41T",
+            "Prowise Chromebook Eduline",
+            "Sector 5 E3 Chromebook",
+            "Viglen Chromebook 11C"
           ],
           "fsiMilestoneNumber": "M66",
           "isAue": false,
@@ -5418,9 +5418,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "ponyta360": {
@@ -5500,9 +5500,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "rusty": {
@@ -6503,11 +6503,11 @@
             }
           },
           "brandNames": [
+            "DINATECH Gen1 Chromebook  SG20JL1C",
             "Allied Chromebook 11 N5100EO-864180 /  Allied Chromebook 11 N4500EO-432180 /  Allied Chromebook 11 N5100EO-432180",
-            "Evolve III Chromebook 11 E1",
-            "Multilaser Chromebook M11C-PC919",
             "Positivo Chromebook N2320",
-            "DINATECH Gen1 Chromebook  SG20JL1C"
+            "Evolve III Chromebook 11 E1",
+            "Multilaser Chromebook M11C-PC919"
           ],
           "fsiMilestoneNumber": "M105",
           "isAue": false,
@@ -7268,8 +7268,8 @@
             }
           },
           "brandNames": [
-            "AOPEN Chromebox P1 / AOPEN Chromebox Enterprise P1",
-            "Acer Chromebox Mini CXM1 / Acer Chromebox Mini Enterprise  CXM1"
+            "Acer Chromebox Mini CXM1 / Acer Chromebox Mini Enterprise  CXM1",
+            "AOPEN Chromebox P1 / AOPEN Chromebox Enterprise P1"
           ],
           "fsiMilestoneNumber": "M124",
           "isAue": false,
@@ -7507,8 +7507,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook 14c",
-            "HP Chromebook 14 G7"
+            "HP Chromebook 14 G7",
+            "HP Chromebook 14c"
           ],
           "fsiMilestoneNumber": "M87",
           "isAue": false,
@@ -8225,14 +8225,14 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook NL72",
-            "Edxis Chromebook 11 (S30-C) / Edxis Chromebook 11 (S30-CT)",
-            "ADVAN Chromebook 116J",
-            "Multilaser Chromebook M11C-PC916 (clamshell) / Multilaser Chromebook M11HC-PC917 (convertible)",
             "Poin2 Chromebook 11B",
-            "Zyrex Chromebook M432-64/Zyrex Chromebook M432-11",
+            "ADVAN Chromebook 116J",
+            "Edxis Chromebook 11 (S30-C) / Edxis Chromebook 11 (S30-CT)",
+            "Centerm Chromebook M610",
             "Positivo Chromebook N2310",
-            "Centerm Chromebook M610"
+            "Multilaser Chromebook M11C-PC916 (clamshell) / Multilaser Chromebook M11HC-PC917 (convertible)",
+            "Zyrex Chromebook M432-64/Zyrex Chromebook M432-11",
+            "CTL Chromebook NL72"
           ],
           "fsiMilestoneNumber": "M93",
           "isAue": false,
@@ -8337,11 +8337,11 @@
             }
           },
           "brandNames": [
-            "Edxis Chromebook 11 (S30-X) / Edxis Chromebook 11 (S30-XT) / Edxis Chromebook 11 (S30-XP)",
-            "Multilaser Chromebook M11HC-PC917",
-            "LG Chromebook 11TC50Q/11TQ50Q",
             "CTL Chromebook NL72T",
             "Poin2 Chromebook 11E",
+            "Edxis Chromebook 11 (S30-X) / Edxis Chromebook 11 (S30-XT) / Edxis Chromebook 11 (S30-XP)",
+            "LG Chromebook 11TC50Q/11TQ50Q",
+            "Multilaser Chromebook M11HC-PC917",
             "Positivo Chromebook N2312"
           ],
           "fsiMilestoneNumber": "M94",
@@ -9105,8 +9105,8 @@
           },
           "brandNames": [
             "Packard Bell Chromebook 314",
-            "Packard Bell Chromebook 314(PCB314-2 , PCB314-2T)",
-            "Acer Chromebook 314 (CB314-3H , CB314-3HT, C934, C934T)"
+            "Acer Chromebook 314 (CB314-3H , CB314-3HT, C934, C934T)",
+            "Packard Bell Chromebook 314(PCB314-2 , PCB314-2T)"
           ],
           "fsiMilestoneNumber": "M99",
           "isAue": false,
@@ -9418,8 +9418,8 @@
             }
           },
           "brandNames": [
-            "Gateway Chromebook 314",
             "CA14J2",
+            "Gateway Chromebook 314",
             "Acer Chromebook 314 / Acer Chromebook 314 CBOA314-1H"
           ],
           "fsiMilestoneNumber": "M122",
@@ -9619,14 +9619,14 @@
             }
           },
           "brandNames": [
-            "Gateway Chromebook 311",
             "Multilaser Chromebook M11C-PC924",
-            "Zyrex Chromebook M432-2P / Zyrex Chromebook M432-2PT",
-            "Acer Chromebook 311(CO731)",
+            "Edxis E-Lite Chromebook 11",
             "CTL Chromebook PX11EG",
-            "CA11J2",
             "CA11J2 45Wh",
-            "Edxis E-Lite Chromebook 11"
+            "Gateway Chromebook 311",
+            "CA11J2",
+            "Acer Chromebook 311(CO731)",
+            "Zyrex Chromebook M432-2P / Zyrex Chromebook M432-2PT"
           ],
           "fsiMilestoneNumber": "M119",
           "isAue": false,
@@ -9725,11 +9725,11 @@
             }
           },
           "brandNames": [
-            "SPC Chromebook Z1 Mini",
-            "Allied Chromebook 11 N5100P",
-            "Axioo Chromebook P11/Axioo Chromebook P432",
             "Zyrex Chromebook M432-2",
-            "CTL Chromebook PX11E"
+            "CTL Chromebook PX11E",
+            "Axioo Chromebook P11/Axioo Chromebook P432",
+            "SPC Chromebook Z1 Mini",
+            "Allied Chromebook 11 N5100P"
           ],
           "fsiMilestoneNumber": "M92",
           "isAue": false,
@@ -9828,11 +9828,11 @@
             }
           },
           "brandNames": [
+            "Edxis E-Lite Chromebook 14",
             "Axioo Chromebook P14",
             "CTL Chromebook Enterprise/PX14E/PX14EX/PX14EXT",
             "Gateway Chromebook 14",
-            "Arai Nimbus S1 Chromebook Enterprise / Arai Nimbus S2 Chromebook Enterprise",
-            "Edxis E-Lite Chromebook 14"
+            "Arai Nimbus S1 Chromebook Enterprise / Arai Nimbus S2 Chromebook Enterprise"
           ],
           "fsiMilestoneNumber": "M98",
           "isAue": false,
@@ -10598,18 +10598,18 @@
       },
       "brandNames": [
         "ASI Chromebook",
-        "True IDC Chromebook",
-        "eduGear Chromebook R",
-        "Lenovo N21 Chromebook",
-        "M&A Chromebook",
-        "Education Chromebook",
-        "Crambo Chromebook",
-        "Edxis Education Chromebook (NL6)",
-        "Videonet Chromebook",
         "JP Sa Couto Chromebook",
-        "Senkatel C1101 Chromebook",
+        "True IDC Chromebook",
+        "CTL N6 Education Chromebook",
+        "Edxis Education Chromebook (NL6)",
         "RGS Education Chromebook",
-        "CTL N6 Education Chromebook"
+        "Senkatel C1101 Chromebook",
+        "eduGear Chromebook R",
+        "M&A Chromebook",
+        "Videonet Chromebook",
+        "Lenovo N21 Chromebook",
+        "Crambo Chromebook",
+        "Education Chromebook"
       ],
       "fsiMilestoneNumber": "M35",
       "isAue": true,
@@ -10736,8 +10736,8 @@
       },
       "brandNames": [
         "Edxis Chromebook",
-        "Bobicus Chromebook 11",
         "Consumer Chromebook",
+        "Bobicus Chromebook 11",
         "HEXA Chromebook Pi"
       ],
       "fsiMilestoneNumber": "M36",
@@ -11081,11 +11081,11 @@
             }
           },
           "brandNames": [
-            "CTL Chromebox CBx1",
-            "Promethean Chromebox",
-            "ViewSonic NMP660 Chromebox",
             "SMART Chromebox G3",
-            "OWG"
+            "Promethean Chromebox",
+            "OWG",
+            "CTL Chromebox CBx1",
+            "ViewSonic NMP660 Chromebox"
           ],
           "fsiMilestoneNumber": "M65",
           "isAue": false,
@@ -11445,8 +11445,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook 11A G6 EE / HP Chromebook 11A G8 EE",
-            "HP Chromebook 11A G6 EE/ HP Chromebook 11A G8 EE"
+            "HP Chromebook 11A G6 EE/ HP Chromebook 11A G8 EE",
+            "HP Chromebook 11A G6 EE / HP Chromebook 11A G8 EE"
           ],
           "fsiMilestoneNumber": "M71",
           "isAue": false,
@@ -11717,8 +11717,8 @@
             }
           },
           "brandNames": [
-            "100e Gen 2 AST",
-            "IdeaPad 3 Chromebook (11\", 5)"
+            "IdeaPad 3 Chromebook (11\", 5)",
+            "100e Gen 2 AST"
           ],
           "fsiMilestoneNumber": "M80",
           "isAue": false,
@@ -11777,8 +11777,8 @@
             }
           },
           "brandNames": [
-            "Lenovo 300e Gen 2 AST",
-            "NEC Chromebook Y1 Gen2A"
+            "NEC Chromebook Y1 Gen2A",
+            "Lenovo 300e Gen 2 AST"
           ],
           "fsiMilestoneNumber": "M80",
           "isAue": false,
@@ -12099,9 +12099,9 @@
             }
           },
           "brandNames": [
-            "Prowise Chromebook Eduline / Prowise Chromebook Eduline 360",
+            "Lenovo 300e/N23 Yoga/Flex 11 Chromebook",
             "Poin2 Chromebook 11C",
-            "Lenovo 300e/N23 Yoga/Flex 11 Chromebook"
+            "Prowise Chromebook Eduline / Prowise Chromebook Eduline 360"
           ],
           "fsiMilestoneNumber": "-",
           "isAue": false,
@@ -14205,8 +14205,8 @@
         }
       },
       "brandNames": [
-        "Dell Chromebook 11 2-in-1 (3189)",
-        "Dell Chromebook 11 (3180)"
+        "Dell Chromebook 11 (3180)",
+        "Dell Chromebook 11 2-in-1 (3189)"
       ],
       "fsiMilestoneNumber": "M55",
       "isAue": true,
@@ -14337,8 +14337,8 @@
       },
       "brandNames": [
         "HP Chromebook 11 2100-2199 / HP Chromebook 11 G3",
-        "HP Chromebook 14 G4",
-        "HP Chromebook 11 G3/G4/G4 EE"
+        "HP Chromebook 11 G3/G4/G4 EE",
+        "HP Chromebook 14 G4"
       ],
       "fsiMilestoneNumber": "M36",
       "isAue": true,
@@ -16208,9 +16208,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "craask": {
@@ -16358,9 +16358,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "craaskbowl": {
@@ -16630,8 +16630,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook 314(C936 /C936T /C936-TCO /C936T-TCO)",
             "Acer Chromebook 314(CB314-4H / CB314-4HT)",
+            "Acer Chromebook 314(C936 /C936T /C936-TCO /C936T-TCO)",
             "Acer Chromebook Plus 514(CB514-4H/ CB514-4HT), Acer Chromebook Plus Enterprise 514(CBE594-1/ CBE594-1T)"
           ],
           "fsiMilestoneNumber": "M114",
@@ -16672,9 +16672,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "craaswell": {
@@ -16972,9 +16972,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "domiso": {
@@ -17068,6 +17068,11 @@
             "comparedToMostCommon": 0,
             "version": "16836.33.0"
           },
+          "158": {
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 1,
+            "version": "16868.42.0"
+          },
           "brandNameToFormattedDeviceMap": {
             "EP20TN2C": {
               "architecture": "X86",
@@ -17116,6 +17121,11 @@
             "chromeVersion": "156.0.8078.102",
             "comparedToMostCommon": 0,
             "version": "16836.33.0"
+          },
+          "158": {
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 1,
+            "version": "16868.42.0"
           },
           "brandNameToFormattedDeviceMap": {
             "EP20TN1C": {
@@ -17278,8 +17288,8 @@
             }
           },
           "brandNames": [
-            "CA21A",
-            "CTL Chromebook PX111E"
+            "CTL Chromebook PX111E",
+            "CA21A"
           ],
           "fsiMilestoneNumber": "M128",
           "isAue": false,
@@ -17378,10 +17388,10 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook Plus PX141GX / CTL Chromebook Plus PX141GXT / CTL Chromebook Plus Entreprise PX141GX / CTL Chromebook Plus Enterprise PX141GXT",
-            "Glassway Non-X - Development Project",
-            "Glassway CBX - Development Project",
             "CTL Chromebook Enterprise PX141E / CTL Chromebook Enterprise PX141EX / CTL Chromebook Enterprise PX141EXT / CTL Chromebook PX141E / CTL Chromebook PX141EX / CTL Chromebook PX141EXT",
+            "Glassway CBX - Development Project",
+            "Glassway Non-X - Development Project",
+            "CTL Chromebook Plus PX141GX / CTL Chromebook Plus PX141GXT / CTL Chromebook Plus Entreprise PX141GX / CTL Chromebook Plus Enterprise PX141GXT",
             "Poin2 Chromebook Plus 14, Poin2 Chromebook 14E"
           ],
           "fsiMilestoneNumber": "M126",
@@ -17495,11 +17505,11 @@
           "brandNames": [
             "Multi Chromebook M11HC-PC925",
             "Positivo Chromebook N2422",
-            "Centerm Chromebook M612B",
             "aiwa Chromebook S11",
             "T3 Chromebook Convertible Education",
             "Gothrax",
-            "Acer Chromebook Spin 311(ROA732LTN)"
+            "Acer Chromebook Spin 311(ROA732LTN)",
+            "Centerm Chromebook M612B"
           ],
           "fsiMilestoneNumber": "M120",
           "isAue": false,
@@ -17598,11 +17608,11 @@
             }
           },
           "brandNames": [
-            "Positivo Chromebook N2420",
-            "Multi Chromebook M11C-PC926",
             "Centerm Chromebook M612A",
             "GothraxCS",
-            "T3 Chromebook Clamshell Education"
+            "T3 Chromebook Clamshell Education",
+            "Multi Chromebook M11C-PC926",
+            "Positivo Chromebook N2420"
           ],
           "fsiMilestoneNumber": "M123",
           "isAue": false,
@@ -17642,9 +17652,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "guren": {
@@ -17701,11 +17711,11 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook PX121E, CTL Chromebook PX112CT-L, CTL Chromebook PX112C-L",
+            "Acer Chromebook 311 (COA732/COA732T/CB311/CB311T)",
             "Arai Stratus ME1 Chromebook LTE, Arai Stratus ME1 Chromebook Enterprise LTE",
-            "Pegatron CA31T",
+            "CTL Chromebook PX121E, CTL Chromebook PX112CT-L, CTL Chromebook PX112C-L",
             "JPIK Chromebook LEAP T210C",
-            "Acer Chromebook 311 (COA732/COA732T/CB311/CB311T)"
+            "Pegatron CA31T"
           ],
           "fsiMilestoneNumber": "M136",
           "isAue": false,
@@ -17804,11 +17814,11 @@
             }
           },
           "brandNames": [
+            "LG Chromebook 2",
             "Orbic 5G Chromebook",
             "Arai Stratus ME1 Chromebook Convertible, Arai Stratus ME1 Chromebook Enterprise Convertible",
             "Poin2 Chromebook 12P",
-            "Pegatron CA32TC",
-            "LG Chromebook 2"
+            "Pegatron CA32TC"
           ],
           "fsiMilestoneNumber": "M138",
           "isAue": false,
@@ -17901,9 +17911,9 @@
             }
           },
           "brandNames": [
-            "Hideo CBX Development Project",
-            "Hideo non-CBX Development Project",
             "Centerm Chromebook Plus M621 / Centerm Chromebook Plus Enterprise M621",
+            "Hideo non-CBX Development Project",
+            "Hideo CBX Development Project",
             "Centerm Chromebook M621 / Centerm Chromebook Enterprise M621"
           ],
           "fsiMilestoneNumber": "M124",
@@ -17944,9 +17954,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "joxer": {
@@ -17998,8 +18008,8 @@
           },
           "brandNames": [
             "HP Chromebook x360 14b-cc0",
-            "HP Chromebook x360 14b-cd0",
             "HP Chromebook Plus x360 14b-cd0",
+            "HP Chromebook x360 14b-cd0",
             "HP Chromebook Plus x360 14b-cc0"
           ],
           "fsiMilestoneNumber": "M120",
@@ -18279,9 +18289,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "pujjo": {
@@ -18661,9 +18671,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "pujjolo": {
@@ -18776,8 +18786,8 @@
             }
           },
           "brandNames": [
-            "Lenovo Chromebook Plus 2-in-1 14ITN10",
-            "Lenovo Chromebook 2-in-1 14ITN10"
+            "Lenovo Chromebook 2-in-1 14ITN10",
+            "Lenovo Chromebook Plus 2-in-1 14ITN10"
           ],
           "fsiMilestoneNumber": "M137",
           "isAue": false,
@@ -18952,10 +18962,10 @@
             }
           },
           "brandNames": [
-            "IdeaPad Slim 3i Chromebook Plus (14\" Intel)",
-            "Lenovo 14e Chromebook Gen 3",
+            "Lenovo 14e Chromebook Gen 3 CB 5",
             "Lenovo 14e Chromebook Gen 3/Lenovo Slim 3i Chromebook 14\"",
-            "Lenovo 14e Chromebook Gen 3 CB 5"
+            "IdeaPad Slim 3i Chromebook Plus (14\" Intel)",
+            "Lenovo 14e Chromebook Gen 3"
           ],
           "fsiMilestoneNumber": "M110",
           "isAue": false,
@@ -19070,9 +19080,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "quandiso": {
@@ -19118,8 +19128,8 @@
           },
           "brandNames": [
             "LI7A",
-            "Edxis Chromebook 11 (S30-C25)",
-            "CTL Chromebook NL73"
+            "CTL Chromebook NL73",
+            "Edxis Chromebook 11 (S30-C25)"
           ],
           "fsiMilestoneNumber": "M121",
           "isAue": false,
@@ -19159,9 +19169,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "quandiso2": {
@@ -19207,8 +19217,8 @@
           },
           "brandNames": [
             "Chromebook M11C-PC928",
-            "LI7C",
-            "CTL Chromebook NL73 Gen 2; CTL Chromebook NL73-8 Gen 2"
+            "CTL Chromebook NL73 Gen 2; CTL Chromebook NL73-8 Gen 2",
+            "LI7C"
           ],
           "fsiMilestoneNumber": "M135",
           "isAue": false,
@@ -19248,9 +19258,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "quandiso360": {
@@ -19301,10 +19311,10 @@
             }
           },
           "brandNames": [
-            "LI7B",
+            "CTL Chromebook NL73T/CTL Chromebook NL73TW",
             "Edxis Chromebook 11 (S30-X25)",
             "mouse Chromebook U1-DAU01GY-A",
-            "CTL Chromebook NL73T/CTL Chromebook NL73TW"
+            "LI7B"
           ],
           "fsiMilestoneNumber": "M121",
           "isAue": false,
@@ -19392,8 +19402,8 @@
           },
           "brandNames": [
             "LI7D",
-            "CTL Chromebook NL73T Gen 2, CTL Chromebook NL73TWB Gen 2, CTL Chromebook NL73TW Gen 2",
-            "Chromebook M11HC-PC927"
+            "Chromebook M11HC-PC927",
+            "CTL Chromebook NL73T Gen 2, CTL Chromebook NL73TWB Gen 2, CTL Chromebook NL73TW Gen 2"
           ],
           "fsiMilestoneNumber": "M135",
           "isAue": false,
@@ -19733,9 +19743,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "rull": {
@@ -19808,9 +19818,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "rynax": {
@@ -19883,9 +19893,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.123",
-            "comparedToMostCommon": 2,
-            "version": "16868.37.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "sundance": {
@@ -19958,9 +19968,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "teliks": {
@@ -20149,8 +20159,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook CX15 (CX1505CTA) / ASUS Chromebook Enterprise CX15 (CX1505CTA) / ASUS Chromebook CB15 (CB1505CTA), ASUS Chromebook Enterprise CB15(CB1505CTA)",
-            "ASUS Chromebook Plus CX15 (CX1505CTA) / ASUS Chromebook Plus Enterprise CX15 (CX1505CTA) / ASUS Chromebook Plus CB15 (CB1505CTA)"
+            "ASUS Chromebook Plus CX15 (CX1505CTA) / ASUS Chromebook Plus Enterprise CX15 (CX1505CTA) / ASUS Chromebook Plus CB15 (CB1505CTA)",
+            "ASUS Chromebook CX15 (CX1505CTA) / ASUS Chromebook Enterprise CX15 (CX1505CTA) / ASUS Chromebook CB15 (CB1505CTA), ASUS Chromebook Enterprise CB15(CB1505CTA)"
           ],
           "fsiMilestoneNumber": "M133",
           "isAue": false,
@@ -20231,8 +20241,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook CX14 (CX1405CTA) / ASUS Chromebook Enterprise CX14 (CX1405CTA) / ASUS Chromebook CB14 (CB1405CTA), ASUS Chromebook Enterprise CB14(CB1405CTA)",
-            "ASUS Chromebook Plus CX14 (CX1405CTA) / ASUS Chromebook Plus Enterprise CX14 (CX1405CTA) / ASUS Chromebook Plus CB14 (CB1405CTA)"
+            "ASUS Chromebook Plus CX14 (CX1405CTA) / ASUS Chromebook Plus Enterprise CX14 (CX1405CTA) / ASUS Chromebook Plus CB14 (CB1405CTA)",
+            "ASUS Chromebook CX14 (CX1405CTA) / ASUS Chromebook Enterprise CX14 (CX1405CTA) / ASUS Chromebook CB14 (CB1405CTA), ASUS Chromebook Enterprise CB14(CB1405CTA)"
           ],
           "fsiMilestoneNumber": "M133",
           "isAue": false,
@@ -20272,9 +20282,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "uldren": {
@@ -20347,9 +20357,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "uldren360": {
@@ -20422,9 +20432,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "uldrenite": {
@@ -20837,8 +20847,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook Plus 14a-nf0xxx",
-            "HP Chromebook 14a-nf0xxx"
+            "HP Chromebook 14a-nf0xxx",
+            "HP Chromebook Plus 14a-nf0xxx"
           ],
           "fsiMilestoneNumber": "M120",
           "isAue": false,
@@ -21042,9 +21052,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "yavilla": {
@@ -21192,9 +21202,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         }
       }
@@ -21532,9 +21542,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "apel": {
@@ -22105,8 +22115,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook 311 (C733, C733U, C733T)",
-            "Acer Chromebook 311 (CB311-9H, CB311-9HT)"
+            "Acer Chromebook 311 (CB311-9H, CB311-9HT)",
+            "Acer Chromebook 311 (C733, C733U, C733T)"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": false,
@@ -22453,9 +22463,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "droid": {
@@ -22542,9 +22552,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "fleex": {
@@ -22665,8 +22675,8 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook VX11,  CTL Chromebook VX11T",
-            "Poin2 Chromebook 11P"
+            "Poin2 Chromebook 11P",
+            "CTL Chromebook VX11,  CTL Chromebook VX11T"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -22747,8 +22757,8 @@
             }
           },
           "brandNames": [
-            "Poin2 Chromebook 11P",
-            "CTL Chromebook VX11T"
+            "CTL Chromebook VX11T",
+            "Poin2 Chromebook 11P"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -22995,22 +23005,22 @@
             }
           },
           "brandNames": [
-            "EVERCOSS Chromebook CB1/CB1A",
-            "Positivo Chromebook N2210",
-            "Zyrex Chromebook M432-1/M432-128/Zyrex Chromebook 360-1",
-            "Multilaser Chromebook M11C-PC914",
-            "Baicells Chromebook BB01",
-            "Edxis Chromebook 11 (S20-C)",
-            "SPC Chromebook X1 Mini",
             "Poin2 Chromebook 11A",
-            "XO Chromebook",
             "Sector 5 E4 LTE Chromebook",
-            "WS Chromebook A101",
             "Pixart Rxart Chromebook",
-            "JOI Chromebook C100",
-            "Axioo Chromebook",
+            "Edxis Chromebook 11 (S20-C)",
+            "ADVAN Chromebook 116",
             "CTL Chromebook NL71/CT/LTE",
-            "ADVAN Chromebook 116"
+            "Positivo Chromebook N2210",
+            "Axioo Chromebook",
+            "SPC Chromebook X1 Mini",
+            "EVERCOSS Chromebook CB1/CB1A",
+            "Baicells Chromebook BB01",
+            "Zyrex Chromebook M432-1/M432-128/Zyrex Chromebook 360-1",
+            "JOI Chromebook C100",
+            "Multilaser Chromebook M11C-PC914",
+            "WS Chromebook A101",
+            "XO Chromebook"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -23169,21 +23179,21 @@
             }
           },
           "brandNames": [
-            "ADVAN Chromebook 116",
-            "SPC Chromebook X1 Mini",
-            "Multilaser Chromebook M11HC-PC915",
-            "Poin2 Chromebook 11A",
             "Ascon Chromebook 11A",
-            "Axioo Chromebook 360",
-            "Pixart Rxart Chromebook",
-            "Baicells Chromebook BB01",
-            "CTL Chromebook NL71T/TW/TWB",
-            "Positivo Chromebook N2212",
-            "JOI Chromebook C100",
             "Zyrex Chromebook 360",
-            "WS Chromebook A101",
+            "Baicells Chromebook BB01",
             "EVERCOSS Chromebook CB1A",
-            "Edxis Chromebook 11 (S20-X)"
+            "Multilaser Chromebook M11HC-PC915",
+            "Positivo Chromebook N2212",
+            "ADVAN Chromebook 116",
+            "Edxis Chromebook 11 (S20-X)",
+            "SPC Chromebook X1 Mini",
+            "Axioo Chromebook 360",
+            "WS Chromebook A101",
+            "Pixart Rxart Chromebook",
+            "JOI Chromebook C100",
+            "CTL Chromebook NL71T/TW/TWB",
+            "Poin2 Chromebook 11A"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -23264,8 +23274,8 @@
             }
           },
           "brandNames": [
-            "IdeaPad 3 CB 14IGL05",
-            "Lenovo Chromebook S340-14 and Lenovo Chromebook S340-14 Touch"
+            "Lenovo Chromebook S340-14 and Lenovo Chromebook S340-14 Touch",
+            "IdeaPad 3 CB 14IGL05"
           ],
           "fsiMilestoneNumber": "M74",
           "isAue": false,
@@ -23605,9 +23615,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "orbatrix": {
@@ -23814,11 +23824,11 @@
             }
           },
           "brandNames": [
-            "NEC Chromebook Y1",
             "Lenovo 300e/500e Chromebook 2nd Gen",
-            "Lenovo Chromebook C340-11/300e/500e Chromebook 2nd Gen",
+            "NEC Chromebook Y1 Gen 2",
             "IdeaPad Flex 3 CB 11IGL05",
-            "NEC Chromebook Y1 Gen 2"
+            "Lenovo Chromebook C340-11/300e/500e Chromebook 2nd Gen",
+            "NEC Chromebook Y1"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": false,
@@ -24008,9 +24018,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "vorticon": {
@@ -24600,9 +24610,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "duffy": {
@@ -24750,9 +24760,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "kaisa": {
@@ -24953,10 +24963,10 @@
             }
           },
           "brandNames": [
-            "Promethean Chromebox 2",
-            "Wyvern MobLab",
             "CTL Chromebox CBx2/Enterprise CBx2",
-            "ViewSonic NMP760 Chromebox"
+            "ViewSonic NMP760 Chromebox",
+            "Wyvern MobLab",
+            "Promethean Chromebox 2"
           ],
           "fsiMilestoneNumber": "M86",
           "isAue": false,
@@ -25501,10 +25511,10 @@
         }
       },
       "brandNames": [
-        "Lenovo N22 Chromebook",
-        "Lenovo N42 Chromebook",
         "Lenovo N23 Chromebook (Touch)",
-        "Lenovo N23 Chromebook"
+        "Lenovo N42 Chromebook",
+        "Lenovo N23 Chromebook",
+        "Lenovo N22 Chromebook"
       ],
       "fsiMilestoneNumber": "M48",
       "isAue": true,
@@ -25603,14 +25613,14 @@
         }
       },
       "brandNames": [
-        "Positivo Chromebook C216B",
-        "Mecer V2 Chromebook",
         "Acer Chromebook 11 N7 (C731, C731T)",
-        "Edxis Education Chromebook (NL6D)",
-        "HP Chromebook 11 G5 EE",
         "EduGear Chromebook R",
+        "CTL NL61 Chromebook",
+        "Mecer V2 Chromebook",
         "N/A",
-        "CTL NL61 Chromebook"
+        "Positivo Chromebook C216B",
+        "Edxis Education Chromebook (NL6D)",
+        "HP Chromebook 11 G5 EE"
       ],
       "fsiMilestoneNumber": "M52",
       "isAue": true,
@@ -26211,8 +26221,8 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook Tablet Tx1 for Education",
-            "AOpen Chromebook Commercial Tab"
+            "AOpen Chromebook Commercial Tab",
+            "CTL Chromebook Tablet Tx1 for Education"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": true,
@@ -26475,8 +26485,8 @@
             }
           },
           "brandNames": [
-            "Crystaldrift Development Product",
-            "SPC Chromebook V1"
+            "SPC Chromebook V1",
+            "Crystaldrift Development Product"
           ],
           "fsiMilestoneNumber": "M117",
           "isAue": false,
@@ -26673,9 +26683,9 @@
             "version": "16700.74.0"
           },
           "servingStable": {
-            "chromeVersion": "158.0.8127.135",
-            "comparedToMostCommon": 2,
-            "version": "16868.39.0"
+            "chromeVersion": "158.0.8127.138",
+            "comparedToMostCommon": 0,
+            "version": "16868.42.0"
           }
         },
         "whiterun": {
@@ -27093,8 +27103,8 @@
             }
           },
           "brandNames": [
-            "Gateway Chromebook 314 (CBO314-2H/CBO314-2HT)",
-            "Acer Chromebook 314 (CBOA314-2H/CBOA314-2HT | C925/C925T)"
+            "Acer Chromebook 314 (CBOA314-2H/CBOA314-2HT | C925/C925T)",
+            "Gateway Chromebook 314 (CBO314-2H/CBO314-2HT)"
           ],
           "fsiMilestoneNumber": "M145",
           "isAue": false,
@@ -29672,8 +29682,8 @@
             }
           },
           "brandNames": [
-            "Orbic Chromebook",
-            "Libera-Merdeka Chromebook C100/C110/C120/C150"
+            "Libera-Merdeka Chromebook C100/C110/C120/C150",
+            "Orbic Chromebook"
           ],
           "fsiMilestoneNumber": "M100",
           "isAue": false,
@@ -30012,10 +30022,10 @@
         }
       },
       "brandNames": [
-        "Medion Chromebook Akoya S2013",
         "Haier Chromebook 11",
         "Lava Xolo Chromebook",
-        "True IDC Chromebook 11"
+        "True IDC Chromebook 11",
+        "Medion Chromebook Akoya S2013"
       ],
       "fsiMilestoneNumber": "M41",
       "isAue": true,
@@ -30110,15 +30120,15 @@
         }
       },
       "brandNames": [
-        "NComputing Chromebook CX100",
+        "VideoNet Chromebook BL10",
+        "Poin2 Chromebook 11",
+        "HiSense Chromebook 11",
         "Positivo Chromebook CH1190",
-        "Epik 11.6\" Chromebook  ELB1101",
-        "Mecer Chromebook",
+        "NComputing Chromebook CX100",
         "EduGear Chromebook K",
         "CTL J2 / J4 Chromebook",
-        "HiSense Chromebook 11",
-        "VideoNet Chromebook BL10",
-        "Poin2 Chromebook 11"
+        "Epik 11.6\" Chromebook  ELB1101",
+        "Mecer Chromebook"
       ],
       "fsiMilestoneNumber": "M41",
       "isAue": true,
@@ -30258,15 +30268,15 @@
         }
       },
       "brandNames": [
+        "PCMerge Chromebook PCM-116E/PCM-116EB",
+        "MEDION Chromebook S2015",
+        "Viglen Chromebook 11",
+        "Haier Chromebook 11e",
+        "Sector 5 E1 Rugged Chromebook",
+        "Prowise Chromebook Entryline",
         "Lumos Education Chromebook",
         "EduGear Chromebook M",
-        "Nexian Chromebook 11.6\"",
-        "Haier Chromebook 11e",
-        "Viglen Chromebook 11",
-        "PCMerge Chromebook PCM-116E/PCM-116EB",
-        "Sector 5 E1 Rugged Chromebook",
-        "MEDION Chromebook S2015",
-        "Prowise Chromebook Entryline"
+        "Nexian Chromebook 11.6\""
       ],
       "fsiMilestoneNumber": "M41",
       "isAue": true,
@@ -31543,13 +31553,13 @@
         }
       },
       "brandNames": [
-        "CTL J5 Chromebook",
-        "Edugear CMT Chromebook",
         "Prowise Chromebook Proline",
         "PCMerge Chromebook PCM-116T-432B",
+        "Edugear CMT Chromebook",
+        "Multilaser Chromebook M11C",
         "Viglen Chromebook 360",
         "Haier Chromebook 11 C",
-        "Multilaser Chromebook M11C"
+        "CTL J5 Chromebook"
       ],
       "fsiMilestoneNumber": "M52",
       "isAue": true,
@@ -32579,7 +32589,7 @@
     }
   },
   "creationDate": "2026-12-18",
-  "creationTime": "11:45 PT",
+  "creationTime": "15:49 PT",
   "enterprisePins": [
     158,
     156,
