@@ -114,9 +114,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -189,9 +189,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -251,9 +251,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -599,9 +599,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -739,22 +739,22 @@
             }
           },
           "brandNames": [
-            "Bujia Development Product",
             "LG Chromebox OPS CRMQ-1LDGA",
-            "SPC Chromebox OPS",
             "Prowise OPS",
-            "ViewSonic Chromebox OPS",
-            "AOPEN Chromebox OPS / AOPEN Chromebox Enterprise OPS",
             "CTL Chromebox OPS OPx1-3 / CTL Chromebox Enterprise OPS OPx1-3 / CTL Chromebox OPS OPx1-7 / CTL Chromebox Enterprise OPS OPx1-7",
-            "Promethean Chromebox OPS",
-            "Dabliu Chromebox OPS",
-            "Newline Chromebox OPS",
             "Evolve III Chromebox OPS Connect",
-            "Satsuki Chromebox OPS / Satsuki Chromebox Enterprise OPS",
-            "BenQ Chromebox OPS TEY1C",
+            "ViewSonic Chromebox OPS",
             "IMAGO Chromebox OPS",
             "SMART Chromebox OPS CB13-i3 / SMART Chromebox OPS CB13-i5",
-            "Centerm Chromebox OPS OP660 / Centerm Chromebox Enterprise OPS OP660"
+            "Promethean Chromebox OPS",
+            "Bujia Development Product",
+            "AOPEN Chromebox OPS / AOPEN Chromebox Enterprise OPS",
+            "Newline Chromebox OPS",
+            "Dabliu Chromebox OPS",
+            "BenQ Chromebox OPS TEY1C",
+            "Centerm Chromebox OPS OP660 / Centerm Chromebox Enterprise OPS OP660",
+            "SPC Chromebox OPS",
+            "Satsuki Chromebox OPS / Satsuki Chromebox Enterprise OPS"
           ],
           "fsiMilestoneNumber": "M130",
           "isAue": false,
@@ -779,9 +779,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -854,9 +854,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -929,9 +929,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1011,9 +1011,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1085,9 +1085,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1159,11 +1159,11 @@
             }
           },
           "brandNames": [
+            "Centerm Chromebox D661 / Centerm Chromebox Enterprise D661",
             "Lisbon Development Product",
             "AOPEN Chromebox 4 / AOPEN Chromebox Enterprise 4",
-            "Promethean Chromebox 3",
             "CTL Chromebox CBx3 / CTL Chromebox Enterprise CBx3",
-            "Centerm Chromebox D661 / Centerm Chromebox Enterprise D661"
+            "Promethean Chromebox 3"
           ],
           "fsiMilestoneNumber": "M114",
           "isAue": false,
@@ -1188,9 +1188,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1263,9 +1263,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1338,9 +1338,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1419,9 +1419,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1498,9 +1498,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1573,9 +1573,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1655,9 +1655,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1730,9 +1730,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1809,9 +1809,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1884,9 +1884,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -1959,9 +1959,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2034,9 +2034,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2109,9 +2109,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2184,9 +2184,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2240,8 +2240,8 @@
             }
           },
           "brandNames": [
-            "Chromebook x360 14c-cd0",
-            "HP Chromebook Plus X360 14"
+            "HP Chromebook Plus X360 14",
+            "Chromebook x360 14c-cd0"
           ],
           "fsiMilestoneNumber": "M102",
           "isAue": false,
@@ -2266,9 +2266,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2348,9 +2348,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2404,8 +2404,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook Plus CX34 CX3402CBA",
-            "ASUS Chromebook Plus CX34 CX3402CVA"
+            "ASUS Chromebook Plus CX34 CX3402CVA",
+            "ASUS Chromebook Plus CX34 CX3402CBA"
           ],
           "fsiMilestoneNumber": "M115",
           "isAue": false,
@@ -2430,9 +2430,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2486,8 +2486,8 @@
             }
           },
           "brandNames": [
-            "Asus Chromebook Vibe CX34 Flip (CX3401) / Asus Chromebook Vibe CX34 Flip (CX3401FBA)",
-            "ASUS Chromebook CX34 Flip (CX3401) / ASUS Chromebook CX34 Flip (CX3401FBA) / ASUS Chromebook Enterprise CB34 Flip (CB3401) /  ASUS Chromebook Enterprise CX34 Flip (CX3401)"
+            "ASUS Chromebook CX34 Flip (CX3401) / ASUS Chromebook CX34 Flip (CX3401FBA) / ASUS Chromebook Enterprise CB34 Flip (CB3401) /  ASUS Chromebook Enterprise CX34 Flip (CX3401)",
+            "Asus Chromebook Vibe CX34 Flip (CX3401) / Asus Chromebook Vibe CX34 Flip (CX3401FBA)"
           ],
           "fsiMilestoneNumber": "M106",
           "isAue": false,
@@ -2512,9 +2512,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2587,9 +2587,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2662,9 +2662,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2744,9 +2744,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2819,9 +2819,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2894,9 +2894,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -2962,10 +2962,10 @@
             }
           },
           "brandNames": [
-            "IdeaPad Flex 5i Chromebook Plus (14\", 7)",
-            "Lenovo Flex 5i Chromebook (14\", 7)",
             "Lenovo Flex 5i Chromebook 14\"/IdeaPad Flex 5i Chromebook (14\", 7)",
-            "Lenovo 5i Chromebook 16\"/IdeaPad 5i Chromebook (16\", 7)"
+            "Lenovo 5i Chromebook 16\"/IdeaPad 5i Chromebook (16\", 7)",
+            "IdeaPad Flex 5i Chromebook Plus (14\", 7)",
+            "Lenovo Flex 5i Chromebook (14\", 7)"
           ],
           "fsiMilestoneNumber": "M100",
           "isAue": false,
@@ -2990,9 +2990,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3065,9 +3065,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3140,9 +3140,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3215,9 +3215,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3290,9 +3290,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3365,9 +3365,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3821,9 +3821,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -3896,9 +3896,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -4171,11 +4171,11 @@
             }
           },
           "brandNames": [
-            "CTL chromebook NL7",
-            "Lanix Chromebook C116",
-            "Multilaser Chromebook M11C-PC912",
             "Edxis Chromebook 11",
-            "Positivo Chromebook N2110"
+            "Lanix Chromebook C116",
+            "Positivo Chromebook N2110",
+            "CTL chromebook NL7",
+            "Multilaser Chromebook M11C-PC912"
           ],
           "fsiMilestoneNumber": "M66",
           "isAue": false,
@@ -4257,12 +4257,12 @@
             }
           },
           "brandNames": [
-            "Lanix Chromebook C116",
+            "Viglen Chromebook 360C",
             "Edxis Chromebook X11",
-            "Positivo Chromebook N2112",
-            "CTL Chromebook NL7 / NL7T-360 / NL7TW-360",
             "Multilaser Chromebook M11HC-PC911",
-            "Viglen Chromebook 360C"
+            "CTL Chromebook NL7 / NL7T-360 / NL7TW-360",
+            "Positivo Chromebook N2112",
+            "Lanix Chromebook C116"
           ],
           "fsiMilestoneNumber": "M67",
           "isAue": false,
@@ -4691,8 +4691,8 @@
           },
           "brandNames": [
             "ASUS Chromebook C423",
-            "ASUS Chromebook C403",
-            "ASUS Chromebook CX1400CNA"
+            "ASUS Chromebook CX1400CNA",
+            "ASUS Chromebook C403"
           ],
           "fsiMilestoneNumber": "M68",
           "isAue": false,
@@ -4924,11 +4924,11 @@
             }
           },
           "brandNames": [
-            "Sector 5 E3 Chromebook",
             "PCmerge Chromebook AL116",
-            "Viglen Chromebook 11C",
             "Prowise Chromebook Eduline",
-            "CTL Chromebook J41 / J41T"
+            "CTL Chromebook J41 / J41T",
+            "Viglen Chromebook 11C",
+            "Sector 5 E3 Chromebook"
           ],
           "fsiMilestoneNumber": "M66",
           "isAue": false,
@@ -5029,9 +5029,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5104,9 +5104,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5179,9 +5179,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5254,9 +5254,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5329,9 +5329,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5403,9 +5403,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5485,9 +5485,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5560,9 +5560,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5635,9 +5635,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5710,9 +5710,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5785,9 +5785,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5860,9 +5860,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -5935,9 +5935,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6010,9 +6010,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6085,9 +6085,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6354,9 +6354,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6429,9 +6429,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6503,11 +6503,11 @@
             }
           },
           "brandNames": [
-            "Allied Chromebook 11 N5100EO-864180 /  Allied Chromebook 11 N4500EO-432180 /  Allied Chromebook 11 N5100EO-432180",
             "Positivo Chromebook N2320",
-            "Multilaser Chromebook M11C-PC919",
+            "Allied Chromebook 11 N5100EO-864180 /  Allied Chromebook 11 N4500EO-432180 /  Allied Chromebook 11 N5100EO-432180",
             "Evolve III Chromebook 11 E1",
-            "DINATECH Gen1 Chromebook  SG20JL1C"
+            "DINATECH Gen1 Chromebook  SG20JL1C",
+            "Multilaser Chromebook M11C-PC919"
           ],
           "fsiMilestoneNumber": "M105",
           "isAue": false,
@@ -6532,9 +6532,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6607,9 +6607,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6682,9 +6682,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6738,8 +6738,8 @@
             }
           },
           "brandNames": [
-            "Lenovo 100e Chromebook Gen 3 (Intel)",
-            "Lenovo Chromebook (11\", 9) / Lenovo Chrome 11IJL9"
+            "Lenovo Chromebook (11\", 9) / Lenovo Chrome 11IJL9",
+            "Lenovo 100e Chromebook Gen 3 (Intel)"
           ],
           "fsiMilestoneNumber": "M99",
           "isAue": false,
@@ -6764,9 +6764,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6820,8 +6820,8 @@
             }
           },
           "brandNames": [
-            "Lenovo 500e Chromebook Gen 3",
-            "Lenovo Flex 3i-11 Chromebook / IdeaPad Flex 3i Chromebook (11\", 6)"
+            "Lenovo Flex 3i-11 Chromebook / IdeaPad Flex 3i Chromebook (11\", 6)",
+            "Lenovo 500e Chromebook Gen 3"
           ],
           "fsiMilestoneNumber": "M90",
           "isAue": false,
@@ -6846,9 +6846,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6921,9 +6921,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -6990,9 +6990,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7065,9 +7065,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7140,9 +7140,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7212,9 +7212,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7268,8 +7268,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebox Mini CXM1 / Acer Chromebox Mini Enterprise  CXM1",
-            "AOPEN Chromebox P1 / AOPEN Chromebox Enterprise P1"
+            "AOPEN Chromebox P1 / AOPEN Chromebox Enterprise P1",
+            "Acer Chromebox Mini CXM1 / Acer Chromebox Mini Enterprise  CXM1"
           ],
           "fsiMilestoneNumber": "M124",
           "isAue": false,
@@ -7294,9 +7294,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7350,8 +7350,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook x360 11 G4 EE",
-            "HP Fortis x360 11 G3 J Chromebook / HP Fortis x360 11 G3 J Chromebook Enterprise"
+            "HP Fortis x360 11 G3 J Chromebook / HP Fortis x360 11 G3 J Chromebook Enterprise",
+            "HP Chromebook x360 11 G4 EE"
           ],
           "fsiMilestoneNumber": "M88",
           "isAue": false,
@@ -7376,9 +7376,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7451,9 +7451,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7533,9 +7533,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7608,9 +7608,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7683,9 +7683,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7758,9 +7758,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7833,9 +7833,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7908,9 +7908,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -7983,9 +7983,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8058,9 +8058,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8133,9 +8133,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8225,14 +8225,14 @@
             }
           },
           "brandNames": [
-            "Multilaser Chromebook M11C-PC916 (clamshell) / Multilaser Chromebook M11HC-PC917 (convertible)",
-            "Centerm Chromebook M610",
             "CTL Chromebook NL72",
-            "Zyrex Chromebook M432-64/Zyrex Chromebook M432-11",
+            "Poin2 Chromebook 11B",
             "Positivo Chromebook N2310",
-            "Edxis Chromebook 11 (S30-C) / Edxis Chromebook 11 (S30-CT)",
+            "Centerm Chromebook M610",
             "ADVAN Chromebook 116J",
-            "Poin2 Chromebook 11B"
+            "Zyrex Chromebook M432-64/Zyrex Chromebook M432-11",
+            "Multilaser Chromebook M11C-PC916 (clamshell) / Multilaser Chromebook M11HC-PC917 (convertible)",
+            "Edxis Chromebook 11 (S30-C) / Edxis Chromebook 11 (S30-CT)"
           ],
           "fsiMilestoneNumber": "M93",
           "isAue": false,
@@ -8257,9 +8257,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8337,12 +8337,12 @@
             }
           },
           "brandNames": [
-            "LG Chromebook 11TC50Q/11TQ50Q",
-            "Edxis Chromebook 11 (S30-X) / Edxis Chromebook 11 (S30-XT) / Edxis Chromebook 11 (S30-XP)",
+            "Positivo Chromebook N2312",
             "CTL Chromebook NL72T",
             "Multilaser Chromebook M11HC-PC917",
+            "LG Chromebook 11TC50Q/11TQ50Q",
             "Poin2 Chromebook 11E",
-            "Positivo Chromebook N2312"
+            "Edxis Chromebook 11 (S30-X) / Edxis Chromebook 11 (S30-XT) / Edxis Chromebook 11 (S30-XP)"
           ],
           "fsiMilestoneNumber": "M94",
           "isAue": false,
@@ -8367,9 +8367,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8442,9 +8442,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8517,9 +8517,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8592,9 +8592,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8667,9 +8667,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8742,9 +8742,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8817,9 +8817,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8892,9 +8892,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -8967,9 +8967,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9042,9 +9042,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9104,9 +9104,9 @@
             }
           },
           "brandNames": [
+            "Packard Bell Chromebook 314(PCB314-2 , PCB314-2T)",
             "Packard Bell Chromebook 314",
-            "Acer Chromebook 314 (CB314-3H , CB314-3HT, C934, C934T)",
-            "Packard Bell Chromebook 314(PCB314-2 , PCB314-2T)"
+            "Acer Chromebook 314 (CB314-3H , CB314-3HT, C934, C934T)"
           ],
           "fsiMilestoneNumber": "M99",
           "isAue": false,
@@ -9131,9 +9131,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9206,9 +9206,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9281,9 +9281,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9356,9 +9356,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9419,8 +9419,8 @@
           },
           "brandNames": [
             "CA14J2",
-            "Gateway Chromebook 314",
-            "Acer Chromebook 314 / Acer Chromebook 314 CBOA314-1H"
+            "Acer Chromebook 314 / Acer Chromebook 314 CBOA314-1H",
+            "Gateway Chromebook 314"
           ],
           "fsiMilestoneNumber": "M122",
           "isAue": false,
@@ -9445,9 +9445,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9501,8 +9501,8 @@
             }
           },
           "brandNames": [
-            "Edxis E-Lite Chromebook 15",
-            "Gateway Chromebook 15"
+            "Gateway Chromebook 15",
+            "Edxis E-Lite Chromebook 15"
           ],
           "fsiMilestoneNumber": "M100",
           "isAue": false,
@@ -9527,9 +9527,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9619,14 +9619,14 @@
             }
           },
           "brandNames": [
-            "Multilaser Chromebook M11C-PC924",
-            "Gateway Chromebook 311",
+            "CTL Chromebook PX11EG",
             "Edxis E-Lite Chromebook 11",
             "CA11J2",
-            "Acer Chromebook 311(CO731)",
+            "Gateway Chromebook 311",
             "CA11J2 45Wh",
             "Zyrex Chromebook M432-2P / Zyrex Chromebook M432-2PT",
-            "CTL Chromebook PX11EG"
+            "Acer Chromebook 311(CO731)",
+            "Multilaser Chromebook M11C-PC924"
           ],
           "fsiMilestoneNumber": "M119",
           "isAue": false,
@@ -9651,9 +9651,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9725,11 +9725,11 @@
             }
           },
           "brandNames": [
-            "Axioo Chromebook P11/Axioo Chromebook P432",
-            "Zyrex Chromebook M432-2",
-            "SPC Chromebook Z1 Mini",
             "CTL Chromebook PX11E",
-            "Allied Chromebook 11 N5100P"
+            "Allied Chromebook 11 N5100P",
+            "Zyrex Chromebook M432-2",
+            "Axioo Chromebook P11/Axioo Chromebook P432",
+            "SPC Chromebook Z1 Mini"
           ],
           "fsiMilestoneNumber": "M92",
           "isAue": false,
@@ -9754,9 +9754,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9828,11 +9828,11 @@
             }
           },
           "brandNames": [
-            "Axioo Chromebook P14",
             "Gateway Chromebook 14",
+            "Edxis E-Lite Chromebook 14",
+            "Axioo Chromebook P14",
             "Arai Nimbus S1 Chromebook Enterprise / Arai Nimbus S2 Chromebook Enterprise",
-            "CTL Chromebook Enterprise/PX14E/PX14EX/PX14EXT",
-            "Edxis E-Lite Chromebook 14"
+            "CTL Chromebook Enterprise/PX14E/PX14EX/PX14EXT"
           ],
           "fsiMilestoneNumber": "M98",
           "isAue": false,
@@ -9857,9 +9857,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -9932,9 +9932,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10007,9 +10007,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10082,9 +10082,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10157,9 +10157,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10232,9 +10232,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10311,9 +10311,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10386,9 +10386,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10597,19 +10597,19 @@
         }
       },
       "brandNames": [
-        "JP Sa Couto Chromebook",
         "Videonet Chromebook",
-        "Lenovo N21 Chromebook",
-        "Crambo Chromebook",
-        "Edxis Education Chromebook (NL6)",
-        "M&A Chromebook",
-        "Senkatel C1101 Chromebook",
-        "CTL N6 Education Chromebook",
         "RGS Education Chromebook",
+        "ASI Chromebook",
+        "Crambo Chromebook",
+        "M&A Chromebook",
+        "Education Chromebook",
+        "CTL N6 Education Chromebook",
+        "Senkatel C1101 Chromebook",
         "eduGear Chromebook R",
         "True IDC Chromebook",
-        "Education Chromebook",
-        "ASI Chromebook"
+        "Lenovo N21 Chromebook",
+        "Edxis Education Chromebook (NL6)",
+        "JP Sa Couto Chromebook"
       ],
       "fsiMilestoneNumber": "M35",
       "isAue": true,
@@ -10736,9 +10736,9 @@
       },
       "brandNames": [
         "Consumer Chromebook",
+        "Bobicus Chromebook 11",
         "HEXA Chromebook Pi",
-        "Edxis Chromebook",
-        "Bobicus Chromebook 11"
+        "Edxis Chromebook"
       ],
       "fsiMilestoneNumber": "M36",
       "isAue": true,
@@ -10874,9 +10874,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10927,9 +10927,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -10980,9 +10980,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11032,9 +11032,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11081,11 +11081,11 @@
             }
           },
           "brandNames": [
-            "SMART Chromebox G3",
-            "Promethean Chromebox",
             "CTL Chromebox CBx1",
+            "SMART Chromebox G3",
             "OWG",
-            "ViewSonic NMP660 Chromebox"
+            "ViewSonic NMP660 Chromebox",
+            "Promethean Chromebox"
           ],
           "fsiMilestoneNumber": "M65",
           "isAue": false,
@@ -11113,9 +11113,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11220,8 +11220,8 @@
             }
           },
           "brandNames": [
-            "Lenovo Chromebook Duet (11\", 9)",
-            "Lenovo Chromebook Duet EDU G2"
+            "Lenovo Chromebook Duet EDU G2",
+            "Lenovo Chromebook Duet (11\", 9)"
           ],
           "fsiMilestoneNumber": "M126",
           "isAue": false,
@@ -11246,9 +11246,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11414,9 +11414,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11474,9 +11474,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11527,9 +11527,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11580,9 +11580,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11633,9 +11633,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11686,9 +11686,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11717,8 +11717,8 @@
             }
           },
           "brandNames": [
-            "100e Gen 2 AST",
-            "IdeaPad 3 Chromebook (11\", 5)"
+            "IdeaPad 3 Chromebook (11\", 5)",
+            "100e Gen 2 AST"
           ],
           "fsiMilestoneNumber": "M80",
           "isAue": false,
@@ -11746,9 +11746,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11777,8 +11777,8 @@
             }
           },
           "brandNames": [
-            "NEC Chromebook Y1 Gen2A",
-            "Lenovo 300e Gen 2 AST"
+            "Lenovo 300e Gen 2 AST",
+            "NEC Chromebook Y1 Gen2A"
           ],
           "fsiMilestoneNumber": "M80",
           "isAue": false,
@@ -11806,9 +11806,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -11925,9 +11925,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12000,9 +12000,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12468,9 +12468,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12543,9 +12543,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12618,9 +12618,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12693,9 +12693,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12768,9 +12768,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12843,9 +12843,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12918,9 +12918,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -12993,9 +12993,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13068,9 +13068,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13199,9 +13199,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13274,9 +13274,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13349,9 +13349,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13424,9 +13424,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13499,9 +13499,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13574,9 +13574,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13649,9 +13649,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13731,9 +13731,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13806,9 +13806,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13881,9 +13881,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -13956,9 +13956,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14031,9 +14031,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14110,9 +14110,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14172,9 +14172,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14437,9 +14437,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14512,9 +14512,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14587,9 +14587,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -14662,9 +14662,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15134,9 +15134,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15187,9 +15187,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15240,9 +15240,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15293,9 +15293,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15353,9 +15353,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15406,9 +15406,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15459,9 +15459,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15512,9 +15512,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15745,9 +15745,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15820,9 +15820,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15889,9 +15889,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -15964,9 +15964,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16039,9 +16039,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16118,9 +16118,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16193,9 +16193,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16268,9 +16268,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16343,9 +16343,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16418,9 +16418,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16493,9 +16493,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16568,9 +16568,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16630,9 +16630,9 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook Plus 514(CB514-4H/ CB514-4HT), Acer Chromebook Plus Enterprise 514(CBE594-1/ CBE594-1T)",
             "Acer Chromebook 314(CB314-4H / CB314-4HT)",
-            "Acer Chromebook 314(C936 /C936T /C936-TCO /C936T-TCO)"
+            "Acer Chromebook 314(C936 /C936T /C936-TCO /C936T-TCO)",
+            "Acer Chromebook Plus 514(CB514-4H/ CB514-4HT), Acer Chromebook Plus Enterprise 514(CBE594-1/ CBE594-1T)"
           ],
           "fsiMilestoneNumber": "M114",
           "isAue": false,
@@ -16657,9 +16657,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16732,9 +16732,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16807,9 +16807,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16882,9 +16882,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -16957,9 +16957,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17032,9 +17032,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17101,9 +17101,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingStable": {
             "chromeVersion": "158.0.8127.138",
@@ -17160,9 +17160,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "138.0.7204.302",
@@ -17242,9 +17242,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17324,9 +17324,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17398,11 +17398,11 @@
             }
           },
           "brandNames": [
-            "Glassway CBX - Development Project",
             "CTL Chromebook Enterprise PX141E / CTL Chromebook Enterprise PX141EX / CTL Chromebook Enterprise PX141EXT / CTL Chromebook PX141E / CTL Chromebook PX141EX / CTL Chromebook PX141EXT",
-            "Glassway Non-X - Development Project",
             "CTL Chromebook Plus PX141GX / CTL Chromebook Plus PX141GXT / CTL Chromebook Plus Entreprise PX141GX / CTL Chromebook Plus Enterprise PX141GXT",
-            "Poin2 Chromebook Plus 14, Poin2 Chromebook 14E"
+            "Poin2 Chromebook Plus 14, Poin2 Chromebook 14E",
+            "Glassway Non-X - Development Project",
+            "Glassway CBX - Development Project"
           ],
           "fsiMilestoneNumber": "M126",
           "isAue": false,
@@ -17427,9 +17427,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17513,13 +17513,13 @@
             }
           },
           "brandNames": [
-            "Multi Chromebook M11HC-PC925",
-            "Gothrax",
-            "T3 Chromebook Convertible Education",
             "Centerm Chromebook M612B",
             "Positivo Chromebook N2422",
             "Acer Chromebook Spin 311(ROA732LTN)",
-            "aiwa Chromebook S11"
+            "aiwa Chromebook S11",
+            "Multi Chromebook M11HC-PC925",
+            "T3 Chromebook Convertible Education",
+            "Gothrax"
           ],
           "fsiMilestoneNumber": "M120",
           "isAue": false,
@@ -17544,9 +17544,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17619,10 +17619,10 @@
           },
           "brandNames": [
             "Positivo Chromebook N2420",
-            "GothraxCS",
-            "Centerm Chromebook M612A",
             "T3 Chromebook Clamshell Education",
-            "Multi Chromebook M11C-PC926"
+            "GothraxCS",
+            "Multi Chromebook M11C-PC926",
+            "Centerm Chromebook M612A"
           ],
           "fsiMilestoneNumber": "M123",
           "isAue": false,
@@ -17647,9 +17647,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17721,11 +17721,11 @@
             }
           },
           "brandNames": [
-            "Arai Stratus ME1 Chromebook LTE, Arai Stratus ME1 Chromebook Enterprise LTE",
-            "JPIK Chromebook LEAP T210C",
-            "Acer Chromebook 311 (COA732/COA732T/CB311/CB311T)",
             "CTL Chromebook PX121E, CTL Chromebook PX112CT-L, CTL Chromebook PX112C-L",
-            "Pegatron CA31T"
+            "JPIK Chromebook LEAP T210C",
+            "Pegatron CA31T",
+            "Acer Chromebook 311 (COA732/COA732T/CB311/CB311T)",
+            "Arai Stratus ME1 Chromebook LTE, Arai Stratus ME1 Chromebook Enterprise LTE"
           ],
           "fsiMilestoneNumber": "M136",
           "isAue": false,
@@ -17750,9 +17750,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17825,10 +17825,10 @@
           },
           "brandNames": [
             "Poin2 Chromebook 12P",
-            "Orbic 5G Chromebook",
-            "LG Chromebook 2",
+            "Arai Stratus ME1 Chromebook Convertible, Arai Stratus ME1 Chromebook Enterprise Convertible",
             "Pegatron CA32TC",
-            "Arai Stratus ME1 Chromebook Convertible, Arai Stratus ME1 Chromebook Enterprise Convertible"
+            "LG Chromebook 2",
+            "Orbic 5G Chromebook"
           ],
           "fsiMilestoneNumber": "M138",
           "isAue": false,
@@ -17853,9 +17853,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -17921,10 +17921,10 @@
             }
           },
           "brandNames": [
-            "Centerm Chromebook Plus M621 / Centerm Chromebook Plus Enterprise M621",
             "Hideo CBX Development Project",
-            "Centerm Chromebook M621 / Centerm Chromebook Enterprise M621",
-            "Hideo non-CBX Development Project"
+            "Hideo non-CBX Development Project",
+            "Centerm Chromebook Plus M621 / Centerm Chromebook Plus Enterprise M621",
+            "Centerm Chromebook M621 / Centerm Chromebook Enterprise M621"
           ],
           "fsiMilestoneNumber": "M124",
           "isAue": false,
@@ -17949,9 +17949,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18017,9 +18017,9 @@
             }
           },
           "brandNames": [
-            "HP Chromebook x360 14b-cc0",
-            "HP Chromebook Plus x360 14b-cc0",
             "HP Chromebook Plus x360 14b-cd0",
+            "HP Chromebook Plus x360 14b-cc0",
+            "HP Chromebook x360 14b-cc0",
             "HP Chromebook x360 14b-cd0"
           ],
           "fsiMilestoneNumber": "M120",
@@ -18045,9 +18045,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18127,9 +18127,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18183,8 +18183,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook 14 inch 14a-nk0xxx",
-            "HP Chromebook Plus 14 inch 14c-na0xxx"
+            "HP Chromebook Plus 14 inch 14c-na0xxx",
+            "HP Chromebook 14 inch 14a-nk0xxx"
           ],
           "fsiMilestoneNumber": "M143",
           "isAue": false,
@@ -18209,9 +18209,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18284,9 +18284,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18366,9 +18366,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18441,9 +18441,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18516,9 +18516,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18591,9 +18591,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18666,9 +18666,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18740,9 +18740,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.150",
@@ -18796,8 +18796,8 @@
             }
           },
           "brandNames": [
-            "Lenovo Chromebook Plus 2-in-1 14ITN10",
-            "Lenovo Chromebook 2-in-1 14ITN10"
+            "Lenovo Chromebook 2-in-1 14ITN10",
+            "Lenovo Chromebook Plus 2-in-1 14ITN10"
           ],
           "fsiMilestoneNumber": "M137",
           "isAue": false,
@@ -18822,9 +18822,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -18904,9 +18904,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.213",
@@ -18972,10 +18972,10 @@
             }
           },
           "brandNames": [
-            "IdeaPad Slim 3i Chromebook Plus (14\" Intel)",
             "Lenovo 14e Chromebook Gen 3 CB 5",
+            "Lenovo 14e Chromebook Gen 3",
             "Lenovo 14e Chromebook Gen 3/Lenovo Slim 3i Chromebook 14\"",
-            "Lenovo 14e Chromebook Gen 3"
+            "IdeaPad Slim 3i Chromebook Plus (14\" Intel)"
           ],
           "fsiMilestoneNumber": "M110",
           "isAue": false,
@@ -19000,9 +19000,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19075,9 +19075,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19164,9 +19164,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19227,8 +19227,8 @@
           },
           "brandNames": [
             "LI7C",
-            "CTL Chromebook NL73 Gen 2; CTL Chromebook NL73-8 Gen 2",
-            "Chromebook M11C-PC928"
+            "Chromebook M11C-PC928",
+            "CTL Chromebook NL73 Gen 2; CTL Chromebook NL73-8 Gen 2"
           ],
           "fsiMilestoneNumber": "M135",
           "isAue": false,
@@ -19253,9 +19253,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19322,9 +19322,9 @@
           },
           "brandNames": [
             "Edxis Chromebook 11 (S30-X25)",
+            "CTL Chromebook NL73T/CTL Chromebook NL73TW",
             "LI7B",
-            "mouse Chromebook U1-DAU01GY-A",
-            "CTL Chromebook NL73T/CTL Chromebook NL73TW"
+            "mouse Chromebook U1-DAU01GY-A"
           ],
           "fsiMilestoneNumber": "M121",
           "isAue": false,
@@ -19349,9 +19349,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19411,9 +19411,9 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook NL73T Gen 2, CTL Chromebook NL73TWB Gen 2, CTL Chromebook NL73TW Gen 2",
+            "LI7D",
             "Chromebook M11HC-PC927",
-            "LI7D"
+            "CTL Chromebook NL73T Gen 2, CTL Chromebook NL73TWB Gen 2, CTL Chromebook NL73TW Gen 2"
           ],
           "fsiMilestoneNumber": "M135",
           "isAue": false,
@@ -19438,9 +19438,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19513,9 +19513,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19588,9 +19588,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19663,9 +19663,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19738,9 +19738,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19813,9 +19813,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19888,9 +19888,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -19963,9 +19963,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20038,9 +20038,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20113,9 +20113,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20169,8 +20169,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook Plus CX15 (CX1505CTA) / ASUS Chromebook Plus Enterprise CX15 (CX1505CTA) / ASUS Chromebook Plus CB15 (CB1505CTA)",
-            "ASUS Chromebook CX15 (CX1505CTA) / ASUS Chromebook Enterprise CX15 (CX1505CTA) / ASUS Chromebook CB15 (CB1505CTA), ASUS Chromebook Enterprise CB15(CB1505CTA)"
+            "ASUS Chromebook CX15 (CX1505CTA) / ASUS Chromebook Enterprise CX15 (CX1505CTA) / ASUS Chromebook CB15 (CB1505CTA), ASUS Chromebook Enterprise CB15(CB1505CTA)",
+            "ASUS Chromebook Plus CX15 (CX1505CTA) / ASUS Chromebook Plus Enterprise CX15 (CX1505CTA) / ASUS Chromebook Plus CB15 (CB1505CTA)"
           ],
           "fsiMilestoneNumber": "M133",
           "isAue": false,
@@ -20195,9 +20195,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20277,9 +20277,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20352,9 +20352,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20427,9 +20427,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20502,9 +20502,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20577,9 +20577,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20651,9 +20651,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20726,9 +20726,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20801,9 +20801,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20857,8 +20857,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook Plus 14a-nf0xxx",
-            "HP Chromebook 14a-nf0xxx"
+            "HP Chromebook 14a-nf0xxx",
+            "HP Chromebook Plus 14a-nf0xxx"
           ],
           "fsiMilestoneNumber": "M120",
           "isAue": false,
@@ -20883,9 +20883,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -20958,9 +20958,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21020,8 +21020,8 @@
             }
           },
           "brandNames": [
-            "HP Chromebook Plus 15",
             "HP Chromebook 15.6\"",
+            "HP Chromebook Plus 15",
             "HP Chromebook 15.6\" 15w"
           ],
           "fsiMilestoneNumber": "M111",
@@ -21047,9 +21047,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21122,9 +21122,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21197,9 +21197,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21261,9 +21261,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21323,9 +21323,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21537,9 +21537,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21612,9 +21612,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21687,9 +21687,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21762,9 +21762,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21837,9 +21837,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21893,8 +21893,8 @@
             }
           },
           "brandNames": [
-            "Chromebook x360 14a-ca0",
-            "Chromebook x360 14b-ca0"
+            "Chromebook x360 14b-ca0",
+            "Chromebook x360 14a-ca0"
           ],
           "fsiMilestoneNumber": "M77",
           "isAue": false,
@@ -21919,9 +21919,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -21994,9 +21994,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22069,9 +22069,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22125,8 +22125,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook 311 (CB311-9H, CB311-9HT)",
-            "Acer Chromebook 311 (C733, C733U, C733T)"
+            "Acer Chromebook 311 (C733, C733U, C733T)",
+            "Acer Chromebook 311 (CB311-9H, CB311-9HT)"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": false,
@@ -22151,9 +22151,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22207,8 +22207,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook Spin 511 (R752T, R752TN)",
-            "Acer Chromebook Spin 311 (CP311-2H, CP311-2HN)"
+            "Acer Chromebook Spin 311 (CP311-2H, CP311-2HN)",
+            "Acer Chromebook Spin 511 (R752T, R752TN)"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": false,
@@ -22233,9 +22233,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22308,9 +22308,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22383,9 +22383,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22458,9 +22458,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22521,8 +22521,8 @@
           },
           "brandNames": [
             "Acer Chromebook 314 (CB314)",
-            "Packard Bell Chromebook 314 (PCB314)",
-            "Acer Chromebook 314 (C933L/LT)"
+            "Acer Chromebook 314 (C933L/LT)",
+            "Packard Bell Chromebook 314 (PCB314)"
           ],
           "fsiMilestoneNumber": "M76",
           "isAue": false,
@@ -22547,9 +22547,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22629,9 +22629,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22685,8 +22685,8 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook VX11,  CTL Chromebook VX11T",
-            "Poin2 Chromebook 11P"
+            "Poin2 Chromebook 11P",
+            "CTL Chromebook VX11,  CTL Chromebook VX11T"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -22711,9 +22711,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22767,8 +22767,8 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook VX11T",
-            "Poin2 Chromebook 11P"
+            "Poin2 Chromebook 11P",
+            "CTL Chromebook VX11T"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -22793,9 +22793,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -22849,8 +22849,8 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook NL81/NL81T",
-            "Multilaser Chromebook M14C-PC918"
+            "Multilaser Chromebook M14C-PC918",
+            "CTL Chromebook NL81/NL81T"
           ],
           "fsiMilestoneNumber": "M86",
           "isAue": false,
@@ -22875,9 +22875,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23015,22 +23015,22 @@
             }
           },
           "brandNames": [
-            "Sector 5 E4 LTE Chromebook",
-            "JOI Chromebook C100",
-            "XO Chromebook",
-            "WS Chromebook A101",
-            "Baicells Chromebook BB01",
-            "Pixart Rxart Chromebook",
-            "SPC Chromebook X1 Mini",
-            "Zyrex Chromebook M432-1/M432-128/Zyrex Chromebook 360-1",
-            "Axioo Chromebook",
-            "Multilaser Chromebook M11C-PC914",
-            "Edxis Chromebook 11 (S20-C)",
             "ADVAN Chromebook 116",
-            "Poin2 Chromebook 11A",
-            "CTL Chromebook NL71/CT/LTE",
+            "Axioo Chromebook",
+            "Positivo Chromebook N2210",
+            "Edxis Chromebook 11 (S20-C)",
+            "SPC Chromebook X1 Mini",
+            "Sector 5 E4 LTE Chromebook",
+            "WS Chromebook A101",
+            "XO Chromebook",
+            "Baicells Chromebook BB01",
             "EVERCOSS Chromebook CB1/CB1A",
-            "Positivo Chromebook N2210"
+            "Zyrex Chromebook M432-1/M432-128/Zyrex Chromebook 360-1",
+            "Poin2 Chromebook 11A",
+            "Multilaser Chromebook M11C-PC914",
+            "Pixart Rxart Chromebook",
+            "JOI Chromebook C100",
+            "CTL Chromebook NL71/CT/LTE"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -23055,9 +23055,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23189,21 +23189,21 @@
             }
           },
           "brandNames": [
-            "Multilaser Chromebook M11HC-PC915",
-            "SPC Chromebook X1 Mini",
-            "Ascon Chromebook 11A",
-            "Pixart Rxart Chromebook",
-            "Baicells Chromebook BB01",
             "JOI Chromebook C100",
+            "WS Chromebook A101",
             "Zyrex Chromebook 360",
-            "CTL Chromebook NL71T/TW/TWB",
-            "Axioo Chromebook 360",
-            "Edxis Chromebook 11 (S20-X)",
-            "ADVAN Chromebook 116",
-            "EVERCOSS Chromebook CB1A",
+            "Baicells Chromebook BB01",
+            "Multilaser Chromebook M11HC-PC915",
+            "Pixart Rxart Chromebook",
+            "Ascon Chromebook 11A",
             "Positivo Chromebook N2212",
+            "CTL Chromebook NL71T/TW/TWB",
+            "EVERCOSS Chromebook CB1A",
+            "ADVAN Chromebook 116",
+            "Edxis Chromebook 11 (S20-X)",
+            "Axioo Chromebook 360",
             "Poin2 Chromebook 11A",
-            "WS Chromebook A101"
+            "SPC Chromebook X1 Mini"
           ],
           "fsiMilestoneNumber": "M83",
           "isAue": false,
@@ -23228,9 +23228,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23284,8 +23284,8 @@
             }
           },
           "brandNames": [
-            "Lenovo Chromebook S340-14 and Lenovo Chromebook S340-14 Touch",
-            "IdeaPad 3 CB 14IGL05"
+            "IdeaPad 3 CB 14IGL05",
+            "Lenovo Chromebook S340-14 and Lenovo Chromebook S340-14 Touch"
           ],
           "fsiMilestoneNumber": "M74",
           "isAue": false,
@@ -23310,9 +23310,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23385,9 +23385,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23460,9 +23460,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23535,9 +23535,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23610,9 +23610,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23685,9 +23685,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23760,9 +23760,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23834,11 +23834,11 @@
             }
           },
           "brandNames": [
-            "Lenovo 300e/500e Chromebook 2nd Gen",
-            "IdeaPad Flex 3 CB 11IGL05",
-            "NEC Chromebook Y1 Gen 2",
             "NEC Chromebook Y1",
-            "Lenovo Chromebook C340-11/300e/500e Chromebook 2nd Gen"
+            "Lenovo 300e/500e Chromebook 2nd Gen",
+            "Lenovo Chromebook C340-11/300e/500e Chromebook 2nd Gen",
+            "IdeaPad Flex 3 CB 11IGL05",
+            "NEC Chromebook Y1 Gen 2"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": false,
@@ -23863,9 +23863,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -23938,9 +23938,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24013,9 +24013,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24088,9 +24088,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24163,9 +24163,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24291,9 +24291,9 @@
             "version": "16937.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8210.0_pre1766068",
-            "comparedToMostCommon": 3,
-            "version": "16916.0.0"
+            "chromeVersion": "161.0.8219.21",
+            "comparedToMostCommon": 0,
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.253",
@@ -24605,9 +24605,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24680,9 +24680,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24755,9 +24755,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24830,9 +24830,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24905,9 +24905,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -24973,10 +24973,10 @@
             }
           },
           "brandNames": [
-            "Wyvern MobLab",
-            "Promethean Chromebox 2",
             "CTL Chromebox CBx2/Enterprise CBx2",
-            "ViewSonic NMP760 Chromebox"
+            "Promethean Chromebox 2",
+            "ViewSonic NMP760 Chromebox",
+            "Wyvern MobLab"
           ],
           "fsiMilestoneNumber": "M86",
           "isAue": false,
@@ -25001,9 +25001,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -25166,9 +25166,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -25197,8 +25197,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook Flip C433",
-            "ASUS Chromebook Flip C434"
+            "ASUS Chromebook Flip C434",
+            "ASUS Chromebook Flip C433"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": false,
@@ -25226,9 +25226,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -25294,9 +25294,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8210.0_pre1766068",
-            "comparedToMostCommon": 3,
-            "version": "16916.0.0"
+            "chromeVersion": "161.0.8219.21",
+            "comparedToMostCommon": 0,
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.290",
@@ -25363,9 +25363,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.290",
@@ -25521,10 +25521,10 @@
         }
       },
       "brandNames": [
-        "Lenovo N23 Chromebook (Touch)",
-        "Lenovo N42 Chromebook",
         "Lenovo N22 Chromebook",
-        "Lenovo N23 Chromebook"
+        "Lenovo N42 Chromebook",
+        "Lenovo N23 Chromebook",
+        "Lenovo N23 Chromebook (Touch)"
       ],
       "fsiMilestoneNumber": "M48",
       "isAue": true,
@@ -25623,14 +25623,14 @@
         }
       },
       "brandNames": [
-        "Acer Chromebook 11 N7 (C731, C731T)",
-        "Mecer V2 Chromebook",
         "CTL NL61 Chromebook",
+        "Acer Chromebook 11 N7 (C731, C731T)",
         "Edxis Education Chromebook (NL6D)",
+        "Mecer V2 Chromebook",
         "HP Chromebook 11 G5 EE",
-        "Positivo Chromebook C216B",
+        "EduGear Chromebook R",
         "N/A",
-        "EduGear Chromebook R"
+        "Positivo Chromebook C216B"
       ],
       "fsiMilestoneNumber": "M52",
       "isAue": true,
@@ -25733,9 +25733,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -25795,9 +25795,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -25870,9 +25870,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26085,9 +26085,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26138,9 +26138,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26231,8 +26231,8 @@
             }
           },
           "brandNames": [
-            "CTL Chromebook Tablet Tx1 for Education",
-            "AOpen Chromebook Commercial Tab"
+            "AOpen Chromebook Commercial Tab",
+            "CTL Chromebook Tablet Tx1 for Education"
           ],
           "fsiMilestoneNumber": "M72",
           "isAue": true,
@@ -26495,8 +26495,8 @@
             }
           },
           "brandNames": [
-            "Crystaldrift Development Product",
-            "SPC Chromebook V1"
+            "SPC Chromebook V1",
+            "Crystaldrift Development Product"
           ],
           "fsiMilestoneNumber": "M117",
           "isAue": false,
@@ -26521,9 +26521,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26603,9 +26603,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26678,9 +26678,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26753,9 +26753,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26832,9 +26832,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26907,9 +26907,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -26982,9 +26982,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27057,9 +27057,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27113,8 +27113,8 @@
             }
           },
           "brandNames": [
-            "Acer Chromebook 314 (CBOA314-2H/CBOA314-2HT | C925/C925T)",
-            "Gateway Chromebook 314 (CBO314-2H/CBO314-2HT)"
+            "Gateway Chromebook 314 (CBO314-2H/CBO314-2HT)",
+            "Acer Chromebook 314 (CBOA314-2H/CBOA314-2HT | C925/C925T)"
           ],
           "fsiMilestoneNumber": "M145",
           "isAue": false,
@@ -27139,9 +27139,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27211,9 +27211,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingStable": {
             "chromeVersion": "158.0.8127.138",
@@ -27276,9 +27276,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27348,9 +27348,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingStable": {
             "chromeVersion": "158.0.8127.138",
@@ -27410,9 +27410,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingStable": {
             "chromeVersion": "158.0.8127.138",
@@ -27474,9 +27474,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27549,9 +27549,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27624,9 +27624,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27706,9 +27706,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27781,9 +27781,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27856,9 +27856,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27912,8 +27912,8 @@
             }
           },
           "brandNames": [
-            "Gateway Chromebook 311 (CBO311-2H/CBO311-2HT)",
-            "Acer Chromebook 311 (CBOA311-2H/CBOA311-2HT)"
+            "Acer Chromebook 311 (CBOA311-2H/CBOA311-2HT)",
+            "Gateway Chromebook 311 (CBO311-2H/CBO311-2HT)"
           ],
           "fsiMilestoneNumber": "M145",
           "isAue": false,
@@ -27938,9 +27938,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -27994,8 +27994,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook CM14(CM1405CM4A) / ASUS Chromebook CM14(CM1406CM4A)/ ASUS Chromebook CL14(CL1405CM4A) / ASUS Chromebook CL14(CL1406CM4A)",
-            "Chromebook CM14 (CM1406) / ASUS Chromebook Enterprise CM14 (CM1406) / ASUS Chromebook CL14 (CM1406) / ASUS Chromebook Enterprise CL14 (CM1406)"
+            "Chromebook CM14 (CM1406) / ASUS Chromebook Enterprise CM14 (CM1406) / ASUS Chromebook CL14 (CM1406) / ASUS Chromebook Enterprise CL14 (CM1406)",
+            "ASUS Chromebook CM14(CM1405CM4A) / ASUS Chromebook CM14(CM1406CM4A)/ ASUS Chromebook CL14(CL1405CM4A) / ASUS Chromebook CL14(CL1406CM4A)"
           ],
           "fsiMilestoneNumber": "M144",
           "isAue": false,
@@ -28020,9 +28020,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28095,9 +28095,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28170,9 +28170,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28245,9 +28245,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28568,8 +28568,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook CM30",
-            "ASUS Chromebook CM3001"
+            "ASUS Chromebook CM3001",
+            "ASUS Chromebook CM30"
           ],
           "fsiMilestoneNumber": "M118",
           "isAue": false,
@@ -28594,9 +28594,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28669,9 +28669,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28751,9 +28751,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28872,9 +28872,9 @@
             "version": "16905.31.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -28942,9 +28942,9 @@
             "version": "16905.31.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29012,9 +29012,9 @@
             "version": "16905.31.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29082,9 +29082,9 @@
             "version": "16905.31.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29466,9 +29466,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29541,9 +29541,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29616,9 +29616,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29698,9 +29698,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29773,9 +29773,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -29848,9 +29848,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30012,9 +30012,9 @@
         }
       },
       "brandNames": [
-        "True IDC Chromebook 11",
         "Lava Xolo Chromebook",
         "Haier Chromebook 11",
+        "True IDC Chromebook 11",
         "Medion Chromebook Akoya S2013"
       ],
       "fsiMilestoneNumber": "M41",
@@ -30110,15 +30110,15 @@
         }
       },
       "brandNames": [
-        "Mecer Chromebook",
-        "Positivo Chromebook CH1190",
-        "CTL J2 / J4 Chromebook",
-        "VideoNet Chromebook BL10",
-        "Poin2 Chromebook 11",
-        "NComputing Chromebook CX100",
         "Epik 11.6\" Chromebook  ELB1101",
+        "Poin2 Chromebook 11",
+        "EduGear Chromebook K",
+        "Mecer Chromebook",
+        "NComputing Chromebook CX100",
+        "VideoNet Chromebook BL10",
         "HiSense Chromebook 11",
-        "EduGear Chromebook K"
+        "Positivo Chromebook CH1190",
+        "CTL J2 / J4 Chromebook"
       ],
       "fsiMilestoneNumber": "M41",
       "isAue": true,
@@ -30258,15 +30258,15 @@
         }
       },
       "brandNames": [
-        "EduGear Chromebook M",
-        "Nexian Chromebook 11.6\"",
-        "Haier Chromebook 11e",
-        "MEDION Chromebook S2015",
-        "Prowise Chromebook Entryline",
-        "PCMerge Chromebook PCM-116E/PCM-116EB",
         "Viglen Chromebook 11",
         "Lumos Education Chromebook",
-        "Sector 5 E1 Rugged Chromebook"
+        "Haier Chromebook 11e",
+        "EduGear Chromebook M",
+        "MEDION Chromebook S2015",
+        "PCMerge Chromebook PCM-116E/PCM-116EB",
+        "Prowise Chromebook Entryline",
+        "Sector 5 E1 Rugged Chromebook",
+        "Nexian Chromebook 11.6\""
       ],
       "fsiMilestoneNumber": "M41",
       "isAue": true,
@@ -30510,9 +30510,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30585,9 +30585,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30660,9 +30660,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30716,8 +30716,8 @@
             }
           },
           "brandNames": [
-            "ASUS Chromebook Flip CX5 (CX5500), ASUS Chromebook Flip C536",
-            "ASUS Chromebook Vibe CX55 Flip"
+            "ASUS Chromebook Vibe CX55 Flip",
+            "ASUS Chromebook Flip CX5 (CX5500), ASUS Chromebook Flip C536"
           ],
           "fsiMilestoneNumber": "M87",
           "isAue": false,
@@ -30742,9 +30742,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30817,9 +30817,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30892,9 +30892,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -30967,9 +30967,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31042,9 +31042,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31124,9 +31124,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31199,9 +31199,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31274,9 +31274,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31349,9 +31349,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31424,9 +31424,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31543,13 +31543,13 @@
         }
       },
       "brandNames": [
+        "Multilaser Chromebook M11C",
         "CTL J5 Chromebook",
-        "Haier Chromebook 11 C",
         "Viglen Chromebook 360",
         "PCMerge Chromebook PCM-116T-432B",
         "Prowise Chromebook Proline",
-        "Multilaser Chromebook M11C",
-        "Edugear CMT Chromebook"
+        "Edugear CMT Chromebook",
+        "Haier Chromebook 11 C"
       ],
       "fsiMilestoneNumber": "M52",
       "isAue": true,
@@ -31873,9 +31873,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -31948,9 +31948,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32023,9 +32023,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32098,9 +32098,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32173,9 +32173,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32248,9 +32248,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32323,9 +32323,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32398,9 +32398,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32454,8 +32454,8 @@
             }
           },
           "brandNames": [
-            "Lenovo 300e Chromebook Gen 3",
-            "NEC Chromebook Y1 Gen3A"
+            "NEC Chromebook Y1 Gen3A",
+            "Lenovo 300e Chromebook Gen 3"
           ],
           "fsiMilestoneNumber": "M90",
           "isAue": false,
@@ -32480,9 +32480,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32555,9 +32555,9 @@
             "version": "16938.0.0"
           },
           "servingDev": {
-            "chromeVersion": "161.0.8219.10",
+            "chromeVersion": "161.0.8219.21",
             "comparedToMostCommon": 0,
-            "version": "16921.7.0"
+            "version": "16921.18.0"
           },
           "servingLtc": {
             "chromeVersion": "150.0.7871.323",
@@ -32579,7 +32579,7 @@
     }
   },
   "creationDate": "2026-12-30",
-  "creationTime": "03:26 PT",
+  "creationTime": "17:43 PT",
   "enterprisePins": [
     158,
     156,
